@@ -1,23 +1,23 @@
 /* Terms, refunds and privacy: the same night palette as the main page, set for reading. */
 :root {
   color-scheme: dark;
-  --bg: #0A0A12;
-  --bg-raise: #11111C;
+  --bg: #0B0A0F;
+  --bg-raise: #15131B;
   --line: rgba(236, 235, 255, 0.09);
   --line-strong: rgba(236, 235, 255, 0.18);
   --fg: #EEEDF7;
   --fg-dim: #A6A3BD;
   --fg-faint: #6F6C88;
   --g-all: linear-gradient(100deg, #FF8A3D 0%, #F0509A 38%, #8B5CF6 66%, #2F9BFF 100%);
-  --font-display: "Unbounded", "Onest", system-ui, sans-serif;
-  --font-body: "Onest", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Noto Serif Display", "Noto Serif", Georgia, serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background:
-    radial-gradient(60% 40% at 50% -10%, rgba(139, 92, 246, 0.22), transparent 70%),
+    radial-gradient(60% 40% at 15% -10%, rgba(150, 120, 230, 0.18), transparent 70%),
     var(--bg);
   color: var(--fg);
   font: 400 1.02rem/1.65 var(--font-body);
@@ -33,18 +33,18 @@ body {
   gap: 10px;
   color: var(--fg);
   text-decoration: none;
-  font: 600 1.02rem/1 var(--font-display);
+  font: 600 1.05rem/1 var(--font-body);
 }
 .back img { width: 32px; height: 32px; }
 h1 {
   margin: 44px 0 6px;
-  font: 600 clamp(1.7rem, 5vw, 2.4rem)/1.15 var(--font-display);
+  font: 400 clamp(2rem, 6vw, 3rem)/1.1 var(--font-display);
   letter-spacing: -0.02em;
 }
 .updated { margin: 0 0 30px; color: var(--fg-faint); font-size: 0.92rem; }
 h2 {
   margin: 34px 0 8px;
-  font: 600 1.12rem/1.3 var(--font-display);
+  font: 400 1.4rem/1.25 var(--font-display);
   letter-spacing: -0.01em;
 }
 p, li { color: var(--fg-dim); }
@@ -55,7 +55,7 @@ b, strong { color: var(--fg); font-weight: 600; }
 a { color: #C9B8FF; }
 .lead {
   padding: 18px 20px;
-  border-radius: 18px;
+  border-radius: 24px;
   background: var(--bg-raise);
   box-shadow: inset 0 0 0 1px var(--line-strong);
   color: var(--fg);
