@@ -4,8 +4,8 @@
   // Файл для завантаження. Щоб випустити нову версію, замініть EdgePad.dmg
   // у корені сайту і змініть тут номер версії та розмір у мегабайтах.
   const RELEASE = {
-    version: '1.3.1',
-    sizeMB: 1.2,
+    version: '1.4',
+    sizeMB: 1.3,
     file: '/EdgePad.dmg',
   };
   // Продаж. checkout — посилання на оплату з Creem (Products → EdgePad → Share).
