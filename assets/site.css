@@ -601,6 +601,19 @@ h1 .w { display: block; width: fit-content; padding-bottom: 0.04em; }
 .feature.c-vol .ico { --tint: var(--blue-hi); }
 .feature.c-seek .ico { --tint: #C3AEFF; }
 .feature.c-media .ico { --tint: #F2A6CB; }
+.feature.c-monitor .ico { --tint: var(--accent); }
+/* A highlighted card across the whole grid for what is new in this version. */
+.feature-wide {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  box-shadow: inset 0 0 0 1px rgba(201, 184, 255, 0.3);
+}
+.feature-wide .ico { flex: none; }
+.feature-wide h3 { margin-top: 10px; }
+.feature-wide p { max-width: 74ch; }
+@media (max-width: 600px) { .feature-wide { flex-direction: column; gap: 0; } .feature-wide h3 { margin-top: 20px; } }
 .feature h3 { margin: 20px 0 0; font-size: 1.12rem; font-weight: 600; letter-spacing: -0.005em; }
 .feature p { margin: 8px 0 0; color: var(--fg-dim); font-size: 0.97rem; }
 .feature .unit { font-family: var(--font-mono); font-size: 0.86em; color: var(--fg); }
