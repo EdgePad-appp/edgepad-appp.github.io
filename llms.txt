@@ -1,0 +1,38 @@
+# EdgePad
+
+> EdgePad is a small macOS utility that turns the edges of the trackpad into sliders. One finger along the left edge changes the brightness of the MacBook or of the external monitor under the pointer, the right edge changes the volume, and the bottom edge scrubs through music and video. A double tap in a top corner plays the previous or next track. Free for 7 days, then $2 once, no subscription.
+
+- Current version: 1.4 (December 2026)
+- Requirements: a Mac with a trackpad, macOS 13 Ventura or later; universal app for Apple silicon and Intel
+- Price: 7-day free trial with every feature, then a one-time $2 license; one key works on three Macs; 1.x updates are free; refunds within 14 days
+- Interface language: Ukrainian for now; the gestures work the same in any language
+- Support: support@edgepad.app
+
+## Pages
+
+- [EdgePad (English)](https://edgepad.app/en/): features, demo, download, purchase and FAQ
+- [EdgePad (Українською)](https://edgepad.app/): the same page in Ukrainian
+- [Download EdgePad 1.4](https://edgepad.app/EdgePad.dmg): disk image, 1.3 MB
+- [Buy a license](https://www.creem.io/product/prod_5KFUcEc7kQLLhs3rM1wYvk): $2 one-time payment via Creem; the key arrives by email
+
+## Features
+
+- Brightness from the left edge: built-in display, Apple displays, and external monitors over DDC/CI on Apple silicon; monitors without DDC/CI are dimmed in software
+- Volume from the right edge, including the speakers of an HDMI or DisplayPort monitor
+- Scrubbing from the bottom edge: Spotify, Music, QuickTime Player and VLC are scrubbed directly, even in the background; video in browsers, IINA and Apple TV is scrubbed with the arrow keys
+- Previous and next track from a double tap in the top-left and top-right corners; each corner's action can be changed
+- Soft click sound on every step, adjustable zones (edges 3–40% wide, corners 8–30 mm), a system-style on-screen indicator
+- Taps, clicks, two-finger scrolling and system gestures keep working as usual; a resting palm is ignored
+
+## Help
+
+- Activation: open EdgePad settings → License tab («Ліцензія»), paste the key, click «Активувати»
+- Updating: download the new version and open it from the disk image; EdgePad moves itself into Applications and keeps the license and settings. After an update, turn EdgePad on again in System Settings → Privacy & Security → Accessibility
+- First launch: EdgePad is not notarized by Apple yet, so macOS asks to allow it once in System Settings → Privacy & Security
+- Accessibility permission is used to press the scrubbing and media keys and to keep the pointer still during a gesture; volume and brightness work without it
+
+## Legal
+
+- [Terms](https://edgepad.app/terms.html#en)
+- [Refund policy](https://edgepad.app/refund.html#en)
+- [Privacy policy](https://edgepad.app/privacy.html#en)
