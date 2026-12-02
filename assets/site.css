@@ -851,6 +851,7 @@ h1 .w { display: block; width: fit-content; padding-bottom: 0.04em; }
 }
 .faq-list details[open] summary::after { transform: rotate(225deg) translate(-3px, -3px); }
 .faq-list details p { margin: 0; padding: 0 26px 24px; color: var(--fg-dim); max-width: 70ch; }
+.faq-list details p a { color: var(--accent); text-underline-offset: 3px; }
 kbd {
   font-family: var(--font-mono);
   font-size: 0.86em;

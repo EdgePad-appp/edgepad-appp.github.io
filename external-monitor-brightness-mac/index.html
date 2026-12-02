@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Як змінити яскравість зовнішнього монітора на Mac · EdgePad</title>
+<meta name="description" content="Чому клавіші яскравості на Mac не працюють із зовнішнім монітором і як це виправити: кнопки монітора, DDC/CI, безкоштовні програми та жест на трекпаді в EdgePad.">
+<meta name="theme-color" content="#0A0A12">
+<link rel="canonical" href="https://edgepad.app/external-monitor-brightness-mac/">
+<link rel="alternate" hreflang="uk" href="https://edgepad.app/external-monitor-brightness-mac/">
+<link rel="alternate" hreflang="en" href="https://edgepad.app/en/external-monitor-brightness-mac/">
+<link rel="alternate" hreflang="x-default" href="https://edgepad.app/en/external-monitor-brightness-mac/">
+<link rel="icon" type="image/png" href="/assets/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Як змінити яскравість зовнішнього монітора на Mac">
+<meta property="og:description" content="Чому клавіші яскравості не працюють із монітором і як змінювати її жестом на трекпаді.">
+<meta property="og:image" content="https://edgepad.app/assets/og-v2.jpg">
+<meta property="og:url" content="https://edgepad.app/external-monitor-brightness-mac/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="EdgePad">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://edgepad.app/#org",
+      "name": "EdgePad",
+      "url": "https://edgepad.app/",
+      "logo": "https://edgepad.app/assets/icon-256.png",
+      "email": "support@edgepad.app",
+      "sameAs": ["https://www.instagram.com/_.alewex/"]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://edgepad.app/external-monitor-brightness-mac/#article",
+      "headline": "Як змінити яскравість зовнішнього монітора на Mac",
+      "description": "Чому клавіші яскравості на Mac не працюють із зовнішнім монітором і як це виправити: кнопки монітора, DDC/CI, безкоштовні програми та жест на трекпаді в EdgePad.",
+      "inLanguage": "uk",
+      "url": "https://edgepad.app/external-monitor-brightness-mac/",
+      "mainEntityOfPage": "https://edgepad.app/external-monitor-brightness-mac/",
+      "image": "https://edgepad.app/assets/og-v2.jpg",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "author": {"@id": "https://edgepad.app/#org"},
+      "publisher": {"@id": "https://edgepad.app/#org"},
+      "about": {"@id": "https://edgepad.app/#app"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://edgepad.app/#app",
+      "name": "EdgePad",
+      "url": "https://edgepad.app/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "macOS 13 or later",
+      "offers": {"@type": "Offer", "price": "2.00", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "EdgePad", "item": "https://edgepad.app/"},
+        {"@type": "ListItem", "position": 2, "name": "Яскравість зовнішнього монітора на Mac", "item": "https://edgepad.app/external-monitor-brightness-mac/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Чому клавіші яскравості на Mac не працюють із зовнішнім монітором?",
+          "acceptedAnswer": {"@type": "Answer", "text": "macOS змінює яскравість лише вбудованого екрана та моніторів Apple. Звичайним моніторам яскравість можна передати через протокол DDC/CI, але для цього потрібна окрема програма."}
+        },
+        {
+          "@type": "Question",
+          "name": "Які монітори підтримує EdgePad?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Будь-які. Монітори з DDC/CI EdgePad регулює так само, як їхні власні кнопки. Решту затемнює програмно: картинка стає темнішою, хоча підсвітка не змінюється."}
+        },
+        {
+          "@type": "Question",
+          "name": "Чи працює EdgePad з кількома моніторами?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Так. Жест змінює яскравість того екрана, на якому зараз курсор."}
+        },
+        {
+          "@type": "Question",
+          "name": "Скільки коштує EdgePad?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Перші 7 днів безкоштовно, далі $2 один раз, без підписки. Потрібен Mac із трекпадом і macOS 13 або новішою."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Display:wght@400;500&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/guide.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="EdgePad, головна сторінка">
+      <img src="/assets/icon-256.png" alt="" width="34" height="34">
+      EdgePad
+    </a>
+    <div class="lang-switch" role="group" aria-label="Мова сайту" style="margin-left: auto">
+      <a href="/external-monitor-brightness-mac/" lang="uk" hreflang="uk" aria-current="page" title="Українська">UA</a>
+      <a href="/en/external-monitor-brightness-mac/" lang="en" hreflang="en" title="English">EN</a>
+    </div>
+    <a class="btn btn-primary btn-small" href="/#download">Завантажити</a>
+  </div>
+</header>
+
+<main class="guide">
+  <article class="wrap">
+    <p class="crumbs"><a href="/">EdgePad</a> / Яскравість монітора на Mac</p>
+    <h1>Як змінити яскравість зовнішнього монітора на Mac</h1>
+    <p class="updated">Оновлено 3 грудня 2026 року</p>
+
+    <div class="answer">
+      <span class="label">Коротко</span>
+      <p>macOS сама керує яскравістю лише екрана MacBook і моніторів Apple. Звичайному монітору яскравість можна передавати з Mac через DDC/CI, який підтримує більшість моделей, але для цього потрібна окрема програма. В <b>EdgePad</b> достатньо провести пальцем угору чи вниз уздовж лівого краю трекпада.</p>
+    </div>
+
+    <figure class="figure">
+      <svg viewBox="0 0 640 300" role="img" aria-label="Палець рухається вгору лівим краєм трекпада, і монітор, на якому курсор, стає яскравішим">
+        <rect x="30" y="16" width="350" height="214" rx="16" fill="#1E1B27" stroke="rgba(238,234,255,.15)"/>
+        <rect x="44" y="30" width="322" height="186" rx="6" fill="#2B2640"/>
+        <rect x="44" y="30" width="322" height="16" rx="6" fill="#3A3456"/>
+        <rect x="66" y="62" width="176" height="122" rx="10" fill="#CDBDFF"/>
+        <rect x="84" y="82" width="104" height="10" rx="5" fill="#1B1530" opacity=".55"/>
+        <rect x="84" y="102" width="138" height="8" rx="4" fill="#1B1530" opacity=".3"/>
+        <rect x="84" y="118" width="120" height="8" rx="4" fill="#1B1530" opacity=".3"/>
+        <rect x="258" y="74" width="90" height="126" rx="10" fill="#8CCBF2"/>
+        <path d="M292 140 l0 30 l8 -8 l6 13 l6 -3 l-6 -12 l11 0 z" fill="#FFFFFF" stroke="#0B0A0F" stroke-width="2" stroke-linejoin="round"/>
+        <rect class="demo-dim" x="44" y="30" width="322" height="186" rx="6" fill="#000"/>
+        <rect x="186" y="230" width="38" height="30" fill="#1E1B27"/>
+        <rect x="146" y="258" width="118" height="10" rx="5" fill="#1E1B27"/>
+        <rect x="430" y="84" width="182" height="128" rx="18" fill="#15131B" stroke="rgba(238,234,255,.18)"/>
+        <rect x="438" y="92" width="16" height="112" rx="8" fill="#F7C27A" opacity=".9"/>
+        <circle class="demo-finger" cx="446" cy="184" r="14" fill="#FFFFFF" opacity=".92"/>
+        <path d="M478 150 l0 -40 M470 118 l8 -9 l8 9" fill="none" stroke="#A9A5B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <figcaption>Палець угору лівим краєм трекпада, і монітор, на якому курсор, стає яскравішим.</figcaption>
+    </figure>
+
+    <h2>Чому клавіші яскравості не працюють з монітором</h2>
+    <p>Клавіші яскравості й повзунок у Пункті керування змінюють яскравість лише вбудованого екрана MacBook та моніторів Apple, як-от Studio Display. Монітором Samsung, LG, Dell чи будь-яким іншим macOS так керувати не вміє, тому повзунка для нього просто немає.</p>
+    <p>Сам монітор такі команди приймати вміє. Більшість моделей підтримує <b>DDC/CI</b>: це стандарт, за яким комп'ютер передає монітору яскравість, контраст і гучність тим самим кабелем, що й зображення. Бракує лише програми, яка ці команди надсилає.</p>
+
+    <h2>Три способи змінювати яскравість</h2>
+    <div class="ways">
+      <section class="way">
+        <h3>1. Кнопки на моніторі</h3>
+        <p>Працює завжди, але незручно: кнопки зазвичай ззаду або знизу, а на кожну зміну йде кілька натискань у меню.</p>
+      </section>
+      <section class="way">
+        <h3>2. Безкоштовні програми для рядка меню</h3>
+        <p>MonitorControl (безкоштовна, з відкритим кодом) і BetterDisplay (основне безкоштовно) додають повзунок яскравості в рядок меню, і клавіші яскравості починають керувати монітором. Добрий вибір, якщо вам потрібна саме яскравість.</p>
+      </section>
+      <section class="way is-ours">
+        <h3>3. Жест на трекпаді з EdgePad</h3>
+        <p>EdgePad перетворює лівий край трекпада на повзунок яскравості. Ведете пальцем угору чи вниз, і змінюється яскравість того екрана, де зараз курсор: MacBook чи монітора на столі. Рука вже на трекпаді, тож не треба тягнутися до клавіш чи меню. Правий край так само змінює гучність, а нижній перемотує музику й відео.</p>
+        <span class="meta">7 днів безкоштовно, далі $2 один раз · macOS 13 і новіші</span>
+      </section>
+    </div>
+
+    <h2>Як налаштувати EdgePad</h2>
+    <ol>
+      <li><a href="/EdgePad.dmg">Завантажте EdgePad</a>, відкрийте образ диска і запустіть програму. Вона сама запропонує переміститися в «Програми».</li>
+      <li>EdgePad ще не нотаризований Apple, тому під час першого запуску macOS попросить дозволити його один раз у <b>Системні параметри → Конфіденційність і безпека</b>.</li>
+      <li>Для яскравості й гучності жодних інших дозволів не потрібно. Наведіть курсор на монітор і проведіть одним пальцем угору вздовж лівого краю трекпада.</li>
+      <li>Унизу екрана з'явиться індикатор із рівнем яскравості та назвою монітора.</li>
+    </ol>
+    <figure class="figure">
+      <img class="hud" src="/assets/hud-brightness.png" width="680" height="148" alt="Індикатор EdgePad: яскравість 81 %" loading="lazy">
+      <figcaption>Так виглядає індикатор EdgePad під час жесту.</figcaption>
+    </figure>
+
+    <h2>Якщо змінюється лише картинка, а не підсвітка</h2>
+    <p>Коли монітор відповідає на DDC/CI, EdgePad змінює справжню яскравість підсвітки, так само як кнопки монітора. Якщо монітор не відповідає, EdgePad затемнює картинку програмно: зображення стає темнішим, але підсвітка лишається тією самою. Увечері цього вистачає, але справжня яскравість менше втомлює очі. Що можна зробити:</p>
+    <ul>
+      <li>Відкрийте меню монітора його кнопками і знайдіть пункт <b>DDC/CI</b>. На деяких моделях він вимкнений із заводу.</li>
+      <li>Підключіть монітор напряму, без док-станції чи перехідника: не всі з них передають DDC.</li>
+      <li>На Mac з процесором Intel EdgePad завжди затемнює зовнішні монітори програмно.</li>
+    </ul>
+
+    <h2>Гучність динаміків монітора</h2>
+    <p>Коли звук іде на монітор через HDMI чи DisplayPort, macOS не дає змінювати гучність: повзунок стає неактивним. EdgePad змінює гучність динаміків такого монітора правим краєм трекпада, через той самий DDC/CI.</p>
+
+    <h2>Часті питання</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Які монітори підтримує EdgePad?</summary>
+        <p>Будь-які. Монітори з DDC/CI EdgePad регулює так само, як їхні власні кнопки. Решту затемнює програмно: картинка стає темнішою, хоча підсвітка не змінюється.</p>
+      </details>
+      <details>
+        <summary>Чи працює з кількома моніторами?</summary>
+        <p>Так. Жест змінює яскравість того екрана, на якому зараз курсор, тож кожен екран налаштовується окремо.</p>
+      </details>
+      <details>
+        <summary>Чи не зашкодить це монітору?</summary>
+        <p>Ні. DDC/CI — це стандартний спосіб керування, який монітор приймає так само, як натискання власних кнопок.</p>
+      </details>
+      <details>
+        <summary>Скільки коштує EdgePad?</summary>
+        <p>Перші 7 днів безкоштовно, з усіма можливостями. Далі $2 один раз, без підписки. Потрібен Mac із трекпадом і macOS 13 або новішою.</p>
+      </details>
+    </div>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <h2 id="cta-title">Спробуйте EdgePad 7 днів безкоштовно</h2>
+      <p>Яскравість, гучність і перемотка з країв трекпада, а треки з його верхніх кутів.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="/EdgePad.dmg">Завантажити EdgePad</a>
+        <a class="btn btn-ghost" href="/">Що ще вміє EdgePad</a>
+      </div>
+      <p class="note">Далі $2 один раз · Mac із трекпадом, macOS 13 і новіші</p>
+    </section>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon-256.png" alt="" width="34" height="34">EdgePad</a>
+    <nav class="foot-links" aria-label="Документи">
+      <a href="/terms.html">Умови</a>
+      <a href="/refund.html">Повернення коштів</a>
+      <a href="/privacy.html">Конфіденційність</a>
+      <a href="https://www.instagram.com/_.alewex/" rel="noopener">Instagram</a>
+      <a href="mailto:support@edgepad.app">Пошта</a>
+    </nav>
+    <p>© 2026 EdgePad. Mac, MacBook і macOS є торговельними марками Apple Inc.</p>
+  </div>
+</footer>
+
+<script>
+  // Вибір мови запам'ятовується так само, як на головній.
+  document.querySelectorAll('.lang-switch a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      try { localStorage.setItem('edgepad.lang', a.lang === 'en' ? 'en' : 'uk'); } catch (e) {}
+    });
+  });
+</script>
+</body>
+</html>

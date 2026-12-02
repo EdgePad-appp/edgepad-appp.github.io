@@ -1,0 +1,107 @@
+/* Guides: long reads that answer one question people search for.
+   Built on site.css (palette, top bar, buttons, FAQ, footer), set for reading. */
+.guide { padding-block: clamp(36px, 6vw, 72px) clamp(56px, 8vw, 96px); }
+.guide .wrap { max-width: 800px; }
+
+.crumbs { margin: 0; font-size: 0.9rem; color: var(--fg-faint); }
+.crumbs a { color: var(--fg-dim); text-decoration: none; }
+.crumbs a:hover { color: var(--fg); }
+
+.guide h1 {
+  margin: 16px 0 10px;
+  font: 400 clamp(2.2rem, 6.4vw, 3.7rem)/1.05 var(--font-display);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.guide .updated { margin: 0 0 30px; color: var(--fg-faint); font-size: 0.9rem; }
+.guide h2 {
+  margin: 60px 0 12px;
+  font-size: clamp(1.7rem, 4vw, 2.3rem);
+  line-height: 1.12;
+}
+.guide h3 { margin: 30px 0 6px; font: 600 1.1rem/1.35 var(--font-body); color: var(--fg); }
+.guide p, .guide li { color: var(--fg-dim); font-size: 1.05rem; }
+.guide p { margin: 12px 0; }
+.guide ul, .guide ol { margin: 12px 0; padding-left: 22px; }
+.guide li { margin: 8px 0; }
+.guide li::marker { color: var(--fg-faint); }
+.guide b, .guide strong { color: var(--fg); font-weight: 600; }
+.guide a:not(.btn) { color: var(--accent); text-underline-offset: 3px; }
+
+/* The short answer up top: what an assistant or a hurried reader should take away. */
+.answer {
+  margin: 0;
+  padding: 22px 24px;
+  border-radius: 24px;
+  background: var(--bg-raise);
+  box-shadow: inset 0 0 0 1px var(--line-strong);
+}
+.guide .answer p { margin: 0; color: var(--fg); font-size: 1.08rem; }
+.answer .label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-faint);
+}
+
+.figure {
+  margin: 34px 0;
+  padding: clamp(14px, 4vw, 28px);
+  border-radius: 24px;
+  background: var(--bg-raise);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.figure svg, .figure img { display: block; width: 100%; height: auto; }
+.figure img.hud { max-width: 420px; margin-inline: auto; border-radius: 18px; }
+.figure figcaption { margin-top: 14px; font-size: 0.92rem; color: var(--fg-faint); text-align: center; }
+
+/* The gesture: a finger slides up the left strip and the monitor under the pointer lights up. */
+.demo-finger { animation: demo-finger 5.2s ease-in-out infinite; }
+.demo-dim { animation: demo-dim 5.2s ease-in-out infinite; }
+@keyframes demo-finger {
+  0%, 12% { transform: translateY(0); }
+  46%, 58% { transform: translateY(-74px); }
+  92%, 100% { transform: translateY(0); }
+}
+@keyframes demo-dim {
+  0%, 12% { opacity: 0.66; }
+  46%, 58% { opacity: 0; }
+  92%, 100% { opacity: 0.66; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .demo-finger { animation: none; transform: translateY(-40px); }
+  .demo-dim { animation: none; opacity: 0.25; }
+}
+
+.ways { display: grid; gap: 12px; margin-top: 22px; }
+.way {
+  padding: 20px 22px;
+  border-radius: 20px;
+  background: var(--bg-raise);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.way.is-ours { box-shadow: inset 0 0 0 1px var(--accent); }
+.guide .way h3 { margin: 0 0 6px; }
+.guide .way p { margin: 0; }
+.way .meta { display: block; margin-top: 10px; font-size: 0.9rem; color: var(--fg-faint); }
+
+.guide .faq-list { margin-top: 22px; }
+.guide .faq-list details p { padding: 0 26px 24px; font-size: 1rem; }
+
+.cta {
+  margin-top: 64px;
+  padding: clamp(22px, 5vw, 34px);
+  border-radius: 28px;
+  background: var(--bg-raise);
+  box-shadow: inset 0 0 0 1px var(--line-strong);
+}
+.guide .cta h2 { margin: 0; }
+.cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.guide .cta .note { margin: 14px 0 0; font-size: 0.92rem; color: var(--fg-faint); }
+
+@media (max-width: 480px) {
+  .cta-actions .btn { width: 100%; }
+}

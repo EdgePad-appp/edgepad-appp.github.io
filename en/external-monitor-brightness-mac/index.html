@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How to change external monitor brightness on a Mac · EdgePad</title>
+<meta name="description" content="Why the Mac brightness keys don't work with an external monitor and how to fix it: the monitor's buttons, DDC/CI, free menu bar apps, and a trackpad gesture in EdgePad.">
+<meta name="theme-color" content="#0A0A12">
+<link rel="canonical" href="https://edgepad.app/en/external-monitor-brightness-mac/">
+<link rel="alternate" hreflang="uk" href="https://edgepad.app/external-monitor-brightness-mac/">
+<link rel="alternate" hreflang="en" href="https://edgepad.app/en/external-monitor-brightness-mac/">
+<link rel="alternate" hreflang="x-default" href="https://edgepad.app/en/external-monitor-brightness-mac/">
+<link rel="icon" type="image/png" href="/assets/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:title" content="How to change external monitor brightness on a Mac">
+<meta property="og:description" content="Why the brightness keys skip your monitor, and how to change it with a trackpad gesture.">
+<meta property="og:image" content="https://edgepad.app/assets/og-en-v2.jpg">
+<meta property="og:url" content="https://edgepad.app/en/external-monitor-brightness-mac/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="EdgePad">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://edgepad.app/#org",
+      "name": "EdgePad",
+      "url": "https://edgepad.app/",
+      "logo": "https://edgepad.app/assets/icon-256.png",
+      "email": "support@edgepad.app",
+      "sameAs": ["https://www.instagram.com/_.alewex/"]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://edgepad.app/en/external-monitor-brightness-mac/#article",
+      "headline": "How to change external monitor brightness on a Mac",
+      "description": "Why the Mac brightness keys don't work with an external monitor and how to fix it: the monitor's buttons, DDC/CI, free menu bar apps, and a trackpad gesture in EdgePad.",
+      "inLanguage": "en",
+      "url": "https://edgepad.app/en/external-monitor-brightness-mac/",
+      "mainEntityOfPage": "https://edgepad.app/en/external-monitor-brightness-mac/",
+      "image": "https://edgepad.app/assets/og-en-v2.jpg",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "author": {"@id": "https://edgepad.app/#org"},
+      "publisher": {"@id": "https://edgepad.app/#org"},
+      "about": {"@id": "https://edgepad.app/#app"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://edgepad.app/#app",
+      "name": "EdgePad",
+      "url": "https://edgepad.app/en/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "macOS 13 or later",
+      "offers": {"@type": "Offer", "price": "2.00", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "EdgePad", "item": "https://edgepad.app/en/"},
+        {"@type": "ListItem", "position": 2, "name": "External monitor brightness on a Mac", "item": "https://edgepad.app/en/external-monitor-brightness-mac/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why don't the Mac brightness keys work with an external monitor?",
+          "acceptedAnswer": {"@type": "Answer", "text": "macOS changes the brightness of the built-in display and Apple displays only. Other monitors can take brightness from the Mac over DDC/CI, but that needs a separate app."}
+        },
+        {
+          "@type": "Question",
+          "name": "Which monitors does EdgePad work with?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Any. Monitors with DDC/CI are adjusted just like with their own buttons. The rest are dimmed in software: the picture gets darker while the backlight stays the same."}
+        },
+        {
+          "@type": "Question",
+          "name": "Does EdgePad work with several monitors?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. The gesture changes the brightness of the screen the pointer is on."}
+        },
+        {
+          "@type": "Question",
+          "name": "How much does EdgePad cost?",
+          "acceptedAnswer": {"@type": "Answer", "text": "The first 7 days are free, then it's $2 once, with no subscription. It needs a Mac with a trackpad and macOS 13 or later."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Display:wght@400;500&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/guide.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/en/" aria-label="EdgePad, home page">
+      <img src="/assets/icon-256.png" alt="" width="34" height="34">
+      EdgePad
+    </a>
+    <div class="lang-switch" role="group" aria-label="Site language" style="margin-left: auto">
+      <a href="/external-monitor-brightness-mac/" lang="uk" hreflang="uk" title="Українська">UA</a>
+      <a href="/en/external-monitor-brightness-mac/" lang="en" hreflang="en" aria-current="page" title="English">EN</a>
+    </div>
+    <a class="btn btn-primary btn-small" href="/en/#download">Download</a>
+  </div>
+</header>
+
+<main class="guide">
+  <article class="wrap">
+    <p class="crumbs"><a href="/en/">EdgePad</a> / Monitor brightness on a Mac</p>
+    <h1>How to change external monitor brightness on a Mac</h1>
+    <p class="updated">Updated 3 December 2026</p>
+
+    <div class="answer">
+      <span class="label">In short</span>
+      <p>macOS only controls the brightness of the MacBook's own screen and Apple displays. Other monitors can take brightness from the Mac over DDC/CI, which most models support, but you need a separate app for it. With <b>EdgePad</b> you just slide a finger up or down the left edge of your trackpad.</p>
+    </div>
+
+    <figure class="figure">
+      <svg viewBox="0 0 640 300" role="img" aria-label="A finger slides up the left edge of the trackpad, and the monitor under the pointer gets brighter">
+        <rect x="30" y="16" width="350" height="214" rx="16" fill="#1E1B27" stroke="rgba(238,234,255,.15)"/>
+        <rect x="44" y="30" width="322" height="186" rx="6" fill="#2B2640"/>
+        <rect x="44" y="30" width="322" height="16" rx="6" fill="#3A3456"/>
+        <rect x="66" y="62" width="176" height="122" rx="10" fill="#CDBDFF"/>
+        <rect x="84" y="82" width="104" height="10" rx="5" fill="#1B1530" opacity=".55"/>
+        <rect x="84" y="102" width="138" height="8" rx="4" fill="#1B1530" opacity=".3"/>
+        <rect x="84" y="118" width="120" height="8" rx="4" fill="#1B1530" opacity=".3"/>
+        <rect x="258" y="74" width="90" height="126" rx="10" fill="#8CCBF2"/>
+        <path d="M292 140 l0 30 l8 -8 l6 13 l6 -3 l-6 -12 l11 0 z" fill="#FFFFFF" stroke="#0B0A0F" stroke-width="2" stroke-linejoin="round"/>
+        <rect class="demo-dim" x="44" y="30" width="322" height="186" rx="6" fill="#000"/>
+        <rect x="186" y="230" width="38" height="30" fill="#1E1B27"/>
+        <rect x="146" y="258" width="118" height="10" rx="5" fill="#1E1B27"/>
+        <rect x="430" y="84" width="182" height="128" rx="18" fill="#15131B" stroke="rgba(238,234,255,.18)"/>
+        <rect x="438" y="92" width="16" height="112" rx="8" fill="#F7C27A" opacity=".9"/>
+        <circle class="demo-finger" cx="446" cy="184" r="14" fill="#FFFFFF" opacity=".92"/>
+        <path d="M478 150 l0 -40 M470 118 l8 -9 l8 9" fill="none" stroke="#A9A5B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <figcaption>Slide up the left edge of the trackpad, and the monitor under the pointer gets brighter.</figcaption>
+    </figure>
+
+    <h2>Why the brightness keys skip your monitor</h2>
+    <p>The brightness keys and the slider in Control Center only change the brightness of the MacBook's built-in screen and Apple displays such as the Studio Display. macOS can't control a Samsung, LG, Dell or any other monitor this way, so there's simply no slider for it.</p>
+    <p>The monitor itself can take these commands. Most models support <b>DDC/CI</b>, a standard that lets a computer send brightness, contrast and volume to the monitor over the same cable as the picture. All that's missing is an app that sends them.</p>
+
+    <h2>Three ways to change the brightness</h2>
+    <div class="ways">
+      <section class="way">
+        <h3>1. The monitor's own buttons</h3>
+        <p>Always works, but it's awkward: the buttons are usually at the back or underneath, and every change takes several presses through a menu.</p>
+      </section>
+      <section class="way">
+        <h3>2. Free menu bar apps</h3>
+        <p>MonitorControl (free and open source) and BetterDisplay (free basics) add a brightness slider to the menu bar and make the brightness keys work with your monitor. A good choice if brightness is all you need.</p>
+      </section>
+      <section class="way is-ours">
+        <h3>3. A trackpad gesture with EdgePad</h3>
+        <p>EdgePad turns the left edge of your trackpad into a brightness slider. Slide a finger up or down and the screen the pointer is on changes: your MacBook or the monitor on your desk. Your hand is already on the trackpad, so there's no reaching for keys or menus. The right edge changes the volume the same way, and the bottom edge scrubs through music and video.</p>
+        <span class="meta">Free for 7 days, then $2 once · macOS 13 or later</span>
+      </section>
+    </div>
+
+    <h2>How to set up EdgePad</h2>
+    <ol>
+      <li><a href="/EdgePad.dmg">Download EdgePad</a>, open the disk image and launch the app. It offers to move itself into Applications.</li>
+      <li>EdgePad isn't notarized by Apple yet, so on first launch macOS asks you to allow it once in <b>System Settings → Privacy &amp; Security</b>.</li>
+      <li>Brightness and volume need no other permissions. Put the pointer on your monitor and slide one finger up the left edge of the trackpad.</li>
+      <li>An indicator with the brightness level and the monitor's name appears at the bottom of the screen.</li>
+    </ol>
+    <figure class="figure">
+      <img class="hud" src="/assets/hud-brightness.png" width="680" height="148" alt="The EdgePad indicator showing brightness at 81%" loading="lazy">
+      <figcaption>The EdgePad indicator during a gesture. The app's interface is in Ukrainian for now.</figcaption>
+    </figure>
+
+    <h2>If only the picture changes, not the backlight</h2>
+    <p>When a monitor answers over DDC/CI, EdgePad changes the real backlight, just like the monitor's buttons. If it doesn't answer, EdgePad dims the picture in software: the image gets darker while the backlight stays the same. That's fine in the evening, but real brightness is easier on the eyes. What you can try:</p>
+    <ul>
+      <li>Open the monitor's menu with its buttons and look for a <b>DDC/CI</b> setting. Some models ship with it turned off.</li>
+      <li>Connect the monitor directly, without a dock or adapter: not all of them pass DDC through.</li>
+      <li>On Intel Macs EdgePad always dims external monitors in software.</li>
+    </ul>
+
+    <h2>Volume of the monitor's speakers</h2>
+    <p>When the sound goes to a monitor over HDMI or DisplayPort, macOS won't let you change the volume: the slider is greyed out. EdgePad changes the volume of that monitor's speakers from the right edge of the trackpad, over the same DDC/CI.</p>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Which monitors does EdgePad work with?</summary>
+        <p>Any. Monitors with DDC/CI are adjusted just like with their own buttons. The rest are dimmed in software: the picture gets darker while the backlight stays the same.</p>
+      </details>
+      <details>
+        <summary>Does it work with several monitors?</summary>
+        <p>Yes. The gesture changes the brightness of the screen the pointer is on, so each screen is set on its own.</p>
+      </details>
+      <details>
+        <summary>Can this harm my monitor?</summary>
+        <p>No. DDC/CI is a standard way to control a monitor, and it takes these commands just like presses of its own buttons.</p>
+      </details>
+      <details>
+        <summary>How much does EdgePad cost?</summary>
+        <p>The first 7 days are free, with every feature. After that it's $2 once, with no subscription. It needs a Mac with a trackpad and macOS 13 or later.</p>
+      </details>
+    </div>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <h2 id="cta-title">Try EdgePad free for 7 days</h2>
+      <p>Brightness, volume and scrubbing from the edges of your trackpad, and tracks from its top corners.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="/EdgePad.dmg">Download EdgePad</a>
+        <a class="btn btn-ghost" href="/en/">What else EdgePad does</a>
+      </div>
+      <p class="note">Then $2 once · Mac with a trackpad, macOS 13 or later</p>
+    </section>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="/en/"><img src="/assets/icon-256.png" alt="" width="34" height="34">EdgePad</a>
+    <nav class="foot-links" aria-label="Documents">
+      <a href="/terms.html#en">Terms</a>
+      <a href="/refund.html#en">Refunds</a>
+      <a href="/privacy.html#en">Privacy</a>
+      <a href="https://www.instagram.com/_.alewex/" rel="noopener">Instagram</a>
+      <a href="mailto:support@edgepad.app">Email</a>
+    </nav>
+    <p>© 2026 EdgePad. Mac, MacBook and macOS are trademarks of Apple Inc.</p>
+  </div>
+</footer>
+
+<script>
+  // The language choice is remembered the same way as on the home page.
+  document.querySelectorAll('.lang-switch a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      try { localStorage.setItem('edgepad.lang', a.lang === 'en' ? 'en' : 'uk'); } catch (e) {}
+    });
+  });
+</script>
+</body>
+</html>
