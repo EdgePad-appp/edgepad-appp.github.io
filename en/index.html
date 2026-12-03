@@ -67,7 +67,7 @@
         "@id": "https://edgepad.app/#org"
       },
       "datePublished": "2026-11-17",
-      "dateModified": "2026-12-02"
+      "dateModified": "2026-12-03"
     },
     {
       "@type": "SoftwareApplication",
@@ -99,6 +99,7 @@
         "@type": "Offer",
         "price": "2.00",
         "priceCurrency": "USD",
+        "priceValidUntil": "2026-12-31",
         "url": "https://www.creem.io/product/prod_5KFUcEc7kQLLhs3rM1wYvk",
         "availability": "https://schema.org/InStock"
       }
@@ -109,7 +110,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Display:wght@400;500&family=JetBrains+Mono:wght@500;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=20261203b">
 </head>
 <body>
 
@@ -141,7 +142,10 @@
     <div class="grain"></div>
     <div class="wrap">
       <div>
-        <span class="chip"><span class="edges" aria-hidden="true"><i></i><i></i><i></i></span>Utility for macOS · <b>version <span data-version>1.2.1</span></b></span>
+        <div class="badges">
+          <span class="chip"><span class="edges" aria-hidden="true"><i></i><i></i><i></i></span>Utility for macOS · <b>version <span data-version>1.2.1</span></b></span>
+          <a class="sale" href="#buy" data-sale>Sale through 31 December: <b>$2</b> instead of <s>$3.99</s></a>
+        </div>
         <h1 id="hero-title">
           <span class="w w-bright">Brightness.</span>
           <span class="w w-vol">Volume.</span>
@@ -319,7 +323,8 @@
       <h2 id="buy-title">Buy once, use it for good</h2>
       <div class="price-card">
         <div>
-          <div class="price"><b data-price>$2</b><span>one time, no subscription</span></div>
+          <div class="price"><b data-price>$2</b><s data-sale aria-label="Regular price $3.99">$3.99</s><span>one time, no subscription</span></div>
+          <p class="sale-note" data-sale>The sale price lasts through 31 December 2026. From 1 January EdgePad costs $3.99. A key you buy now keeps working for good, with nothing more to pay.</p>
           <ul class="price-list">
             <li>Everything EdgePad can do: edges, corners, scrubbing, sound and haptic feedback</li>
             <li>One key for three of your Macs</li>
@@ -387,7 +392,7 @@
       <div class="faq-list">
         <details>
           <summary>How much does EdgePad cost?</summary>
-          <p>The first 7 days are free, with every feature. After that it’s <span data-price>$2</span> once, with no subscription. One key works on three of your Macs, and 1.x updates are free.</p>
+          <p>The first 7 days are free, with every feature. After that it’s <span data-price>$2</span> once, with no subscription<span data-sale> (sale price through 31 December 2026, then $3.99)</span>. One key works on three of your Macs, and 1.x updates are free.</p>
         </details>
         <details>
           <summary>Is the app in English?</summary>
@@ -463,6 +468,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<script src="/assets/price.js"></script>
 <script src="/assets/site.js"></script>
 <!-- Cloudflare Web Analytics: page views without cookies --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "61bad66f031142b1a71217af0bf0dab3"}'></script>
 </body>

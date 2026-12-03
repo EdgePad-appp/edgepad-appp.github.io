@@ -58,7 +58,7 @@
       "url": "https://edgepad.app/en/",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "macOS 13 or later",
-      "offers": {"@type": "Offer", "price": "2.00", "priceCurrency": "USD"}
+      "offers": {"@type": "Offer", "price": "2.00", "priceCurrency": "USD", "priceValidUntil": "2026-12-31"}
     },
     {
       "@type": "BreadcrumbList",
@@ -88,7 +88,7 @@
         {
           "@type": "Question",
           "name": "How much does EdgePad cost?",
-          "acceptedAnswer": {"@type": "Answer", "text": "The first 7 days are free, then it's $2 once, with no subscription. It needs a Mac with a trackpad and macOS 13 or later."}
+          "acceptedAnswer": {"@type": "Answer", "text": "The first 7 days are free, then it's $2 once, with no subscription (sale price through 31 December 2026, then $3.99). It needs a Mac with a trackpad and macOS 13 or later."}
         }
       ]
     }
@@ -98,7 +98,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Display:wght@400;500&display=swap">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=20261203b">
 <link rel="stylesheet" href="/assets/guide.css">
 </head>
 <body>
@@ -167,7 +167,7 @@
       <section class="way is-ours">
         <h3>3. A trackpad gesture with EdgePad</h3>
         <p>EdgePad turns the left edge of your trackpad into a brightness slider. Slide a finger up or down and the screen the pointer is on changes: your MacBook or the monitor on your desk. Your hand is already on the trackpad, so there's no reaching for keys or menus. The right edge changes the volume the same way, and the bottom edge scrubs through music and video.</p>
-        <span class="meta">Free for 7 days, then $2 once · macOS 13 or later</span>
+        <span class="meta">Free for 7 days, then <span data-price>$2</span> once · macOS 13 or later</span>
       </section>
     </div>
 
@@ -210,7 +210,7 @@
       </details>
       <details>
         <summary>How much does EdgePad cost?</summary>
-        <p>The first 7 days are free, with every feature. After that it's $2 once, with no subscription. It needs a Mac with a trackpad and macOS 13 or later.</p>
+        <p>The first 7 days are free, with every feature. After that it's <span data-price>$2</span> once, with no subscription<span data-sale> (sale price through 31 December 2026, then $3.99)</span>. It needs a Mac with a trackpad and macOS 13 or later.</p>
       </details>
     </div>
 
@@ -221,7 +221,7 @@
         <a class="btn btn-primary" href="/EdgePad.dmg">Download EdgePad</a>
         <a class="btn btn-ghost" href="/en/">What else EdgePad does</a>
       </div>
-      <p class="note">Then $2 once · Mac with a trackpad, macOS 13 or later</p>
+      <p class="note">Then <span data-price>$2</span> once<span data-sale>, on sale through 31 December instead of $3.99</span> · Mac with a trackpad, macOS 13 or later</p>
     </section>
   </article>
 </main>
@@ -248,6 +248,7 @@
     });
   });
 </script>
+<script src="/assets/price.js"></script>
 <!-- Cloudflare Web Analytics: page views without cookies --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "61bad66f031142b1a71217af0bf0dab3"}'></script>
 </body>
 </html>

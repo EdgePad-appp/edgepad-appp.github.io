@@ -769,6 +769,29 @@ h1 .w { display: block; width: fit-content; padding-bottom: 0.04em; }
   color: var(--fg);
 }
 .price span { color: var(--fg-dim); font-size: 1.02rem; }
+/* Знижка. Усе з data-sale зникає, коли вона закінчується (assets/price.js). */
+.price s {
+  font: 400 clamp(1.7rem, 4vw, 2.3rem)/1 var(--font-display);
+  color: var(--fg-faint);
+  text-decoration-thickness: 2px;
+}
+.sale-note { margin: 16px 0 0; color: var(--accent); font-size: 0.98rem; line-height: 1.5; }
+.badges { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.sale {
+  display: inline-block;
+  max-width: 100%;
+  padding: 7px 14px;
+  border-radius: 20px;
+  line-height: 1.45;
+  background: rgba(201, 184, 255, 0.12);
+  box-shadow: inset 0 0 0 1px rgba(201, 184, 255, 0.34);
+  color: var(--fg);
+  font-size: 0.86rem;
+  text-decoration: none;
+}
+.sale:hover { background: rgba(201, 184, 255, 0.18); }
+.sale b { color: var(--accent); font-weight: 600; }
+.sale s { color: var(--fg-faint); }
 .price-list { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 12px; }
 .price-list li { position: relative; padding-left: 34px; line-height: 1.45; }
 .price-list li::before {

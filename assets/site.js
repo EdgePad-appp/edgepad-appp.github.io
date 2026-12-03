@@ -12,8 +12,8 @@
   };
   // Продаж. checkout — посилання на оплату з Creem (Products → EdgePad → Share).
   // Поки воно порожнє, кнопка «Купити» лише каже, що продаж скоро відкриється.
+  // Ціна і знижка — в assets/price.js.
   const STORE = {
-    price: '$2',
     checkout: 'https://www.creem.io/product/prod_5KFUcEc7kQLLhs3rM1wYvk',
   };
   // ------------------------------------------------------------------
@@ -86,7 +86,6 @@
   document.querySelectorAll('[data-version]').forEach((el) => { el.textContent = RELEASE.version; });
   document.querySelectorAll('[data-size]').forEach((el) => { el.textContent = T.size; });
   document.querySelectorAll('.js-download').forEach((a) => { a.href = RELEASE.file; });
-  document.querySelectorAll('[data-price]').forEach((el) => { el.textContent = STORE.price; });
   const buyButton = $('buyButton');
   if (STORE.checkout) {
     buyButton.href = STORE.checkout;

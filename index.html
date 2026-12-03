@@ -71,7 +71,7 @@
         "@id": "https://edgepad.app/#org"
       },
       "datePublished": "2026-11-17",
-      "dateModified": "2026-12-02"
+      "dateModified": "2026-12-03"
     },
     {
       "@type": "SoftwareApplication",
@@ -103,6 +103,7 @@
         "@type": "Offer",
         "price": "2.00",
         "priceCurrency": "USD",
+        "priceValidUntil": "2026-12-31",
         "url": "https://www.creem.io/product/prod_5KFUcEc7kQLLhs3rM1wYvk",
         "availability": "https://schema.org/InStock"
       }
@@ -113,7 +114,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Display:wght@400;500&family=JetBrains+Mono:wght@500;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=20261203b">
 </head>
 <body>
 
@@ -145,7 +146,10 @@
     <div class="grain"></div>
     <div class="wrap">
       <div>
-        <span class="chip"><span class="edges" aria-hidden="true"><i></i><i></i><i></i></span>Утиліта для macOS · <b>версія <span data-version>1.1</span></b></span>
+        <div class="badges">
+          <span class="chip"><span class="edges" aria-hidden="true"><i></i><i></i><i></i></span>Утиліта для macOS · <b>версія <span data-version>1.1</span></b></span>
+          <a class="sale" href="#buy" data-sale>Знижка до 1 січня: <b>$2</b> замість <s>$3.99</s></a>
+        </div>
         <h1 id="hero-title">
           <span class="w w-bright">Яскравість.</span>
           <span class="w w-vol">Гучність.</span>
@@ -323,7 +327,8 @@
       <h2 id="buy-title">Купіть один раз і користуйтеся завжди</h2>
       <div class="price-card">
         <div>
-          <div class="price"><b data-price>$2</b><span>один раз, без підписки</span></div>
+          <div class="price"><b data-price>$2</b><s data-sale aria-label="Звичайна ціна $3.99">$3.99</s><span>один раз, без підписки</span></div>
+          <p class="sale-note" data-sale>Ціна зі знижкою діє до 1 січня 2027 року, далі EdgePad коштуватиме $3.99. Ключ, куплений зараз, працює завжди, доплачувати нічого не треба.</p>
           <ul class="price-list">
             <li>Усе, що вміє EdgePad: краї, кути, перемотка, звук і тактильний відгук</li>
             <li>Один ключ на три ваші Mac</li>
@@ -391,7 +396,7 @@
       <div class="faq-list">
         <details>
           <summary>Скільки коштує EdgePad?</summary>
-          <p>Перші 7 днів безкоштовно, з усіма можливостями. Далі <span data-price>$2</span> один раз, без підписки. Один ключ працює на трьох ваших Mac, а оновлення версії 1.x безкоштовні.</p>
+          <p>Перші 7 днів безкоштовно, з усіма можливостями. Далі <span data-price>$2</span> один раз, без підписки<span data-sale> (знижка до 1 січня 2027 року, потім $3.99)</span>. Один ключ працює на трьох ваших Mac, а оновлення версії 1.x безкоштовні.</p>
         </details>
         <details>
           <summary>Як активувати ключ?</summary>
@@ -463,6 +468,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<script src="/assets/price.js"></script>
 <script src="/assets/site.js"></script>
 <!-- Cloudflare Web Analytics: page views without cookies --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "61bad66f031142b1a71217af0bf0dab3"}'></script>
 </body>
