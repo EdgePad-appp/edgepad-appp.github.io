@@ -6,8 +6,8 @@
   // Номер версії й дата також є в структурованих даних (softwareVersion, dateModified)
   // у index.html та en/index.html, у llms.txt і в lastmod у sitemap.xml.
   const RELEASE = {
-    version: '1.4',
-    sizeMB: 1.3,
+    version: '1.5',
+    sizeMB: 1.4,
     file: '/EdgePad.dmg',
   };
   // Продаж. checkout — посилання на оплату з Creem (Products → EdgePad → Share).
@@ -123,10 +123,12 @@
   });
 
   // --- вкладки зі скриншотами застосунку ---
+  // Англійська сторінка показує англійський інтерфейс (assets/en/, з `EdgePad --lang en --marketing`).
+  const SHOTS = document.documentElement.lang.startsWith('en') ? '/assets/en/' : '/assets/';
   const TABS = {
-    zones: { src: '/assets/app-zones.jpg', alt: T.tabs.zones[0], text: T.tabs.zones[1] },
-    corners: { src: '/assets/app-corners.jpg', alt: T.tabs.corners[0], text: T.tabs.corners[1] },
-    feedback: { src: '/assets/app-feedback.jpg', alt: T.tabs.feedback[0], text: T.tabs.feedback[1] },
+    zones: { src: SHOTS + 'app-zones.jpg', alt: T.tabs.zones[0], text: T.tabs.zones[1] },
+    corners: { src: SHOTS + 'app-corners.jpg', alt: T.tabs.corners[0], text: T.tabs.corners[1] },
+    feedback: { src: SHOTS + 'app-feedback.jpg', alt: T.tabs.feedback[0], text: T.tabs.feedback[1] },
   };
   Object.values(TABS).forEach((tab) => { const img = new Image(); img.src = tab.src; });
   document.querySelectorAll('.tabs button').forEach((button) => {
