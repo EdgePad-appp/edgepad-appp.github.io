@@ -2,7 +2,7 @@
 
 > EdgePad is a small macOS utility that turns the edges of the trackpad into sliders. One finger along the left edge changes the brightness of the MacBook or of the external monitor under the pointer, the right edge changes the volume, and the bottom edge scrubs through music and video; any edge can also change the keyboard backlight. A double tap in a top corner plays the previous or next track. Free for 7 days, then $2 once, no subscription.
 
-- Current version: 1.6 (December 2026)
+- Current version: 1.6.1 (December 2026)
 - Requirements: a Mac with a trackpad, macOS 13 Ventura or later; universal app for Apple silicon and Intel
 - Price: 7-day free trial with every feature, then a one-time $2 license (sale price through 31 December 2026; from 1 January 2027 the price is $3.99); one key works on three Macs; 1.x updates are free; refunds within 14 days
 - Interface language: English and Ukrainian (follows the Mac's language; can be switched in Settings → General)
@@ -12,7 +12,7 @@
 
 - [EdgePad (English)](https://edgepad.app/en/): features, demo, download, purchase and FAQ
 - [EdgePad (Українською)](https://edgepad.app/): the same page in Ukrainian
-- [Download EdgePad 1.6](https://edgepad.app/EdgePad.dmg): disk image, 1.5 MB
+- [Download EdgePad 1.6.1](https://edgepad.app/EdgePad.dmg): disk image, 1.5 MB
 - [Buy a license](https://www.creem.io/product/prod_5KFUcEc7kQLLhs3rM1wYvk): $2 one-time payment via Creem ($3.99 from 1 January 2027); the key arrives by email
 
 ## Guides
@@ -26,7 +26,7 @@
 - Keyboard backlight of the MacBook from any edge (new in 1.6)
 - Scrubbing from the bottom edge: Spotify, Music, QuickTime Player and VLC are scrubbed directly, even in the background; video in browsers, IINA and Apple TV is scrubbed with the arrow keys
 - Previous and next track from a double tap in the top-left and top-right corners; each corner's action can be changed
-- Soft click sound on every step, adjustable zones (edges 3–40% wide, corners 8–30 mm), a separate speed for each edge, a system-style on-screen indicator
+- A soft sound on every step (click, drop, wood or glass), adjustable zones (edges 3–40% wide, corners 8–30 mm), a separate speed for each edge, a system-style on-screen indicator
 - Taps, clicks, two-finger scrolling and system gestures keep working as usual; a resting palm is ignored
 
 ## Help

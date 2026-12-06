@@ -7,7 +7,7 @@
   // у index.html та en/index.html, у llms.txt і в lastmod у sitemap.xml.
   // Для автооновлення в самій програмі ../publish-update.sh пише update.json і updates/.
   const RELEASE = {
-    version: '1.6',
+    version: '1.6.1',
     sizeMB: 1.5,
     file: '/EdgePad.dmg',
   };
@@ -33,7 +33,7 @@
     tabs: {
       zones: ['EdgePad settings window, Edges tab', 'The action, width and speed of each edge, and the scrub step.'],
       corners: ['EdgePad settings window, Corners tab', 'An action for each top corner and the corner size in millimeters.'],
-      feedback: ['EdgePad settings window, Feedback tab', 'Scroll sound, haptic feedback, the on-screen indicator and pointer lock.'],
+      feedback: ['EdgePad settings window, Feedback tab', 'Four scroll sounds, haptic feedback, the on-screen indicator and pointer lock.'],
     },
     tracks: ['Sunset', 'Night City', 'Daybreak'],
     sec: 's',
@@ -54,7 +54,7 @@
     tabs: {
       zones: ['Вікно налаштувань EdgePad, вкладка «Краї»', 'Дія, ширина і швидкість кожного краю та крок перемотки.'],
       corners: ['Вікно налаштувань EdgePad, вкладка «Кути»', 'Дія для кожного верхнього кута та їхній розмір у міліметрах.'],
-      feedback: ['Вікно налаштувань EdgePad, вкладка «Відгук»', 'Звук прокрутки, тактильний відгук, індикатор на екрані та фіксація курсора.'],
+      feedback: ['Вікно налаштувань EdgePad, вкладка «Відгук»', 'Чотири звуки прокрутки, тактильний відгук, індикатор на екрані та фіксація курсора.'],
     },
     tracks: ['Захід сонця', 'Нічне місто', 'Світанок'],
     sec: 'с',
