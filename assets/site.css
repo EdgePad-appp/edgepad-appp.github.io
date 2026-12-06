@@ -602,6 +602,7 @@ h1 .w { display: block; width: fit-content; padding-bottom: 0.04em; }
 .feature.c-seek .ico { --tint: #C3AEFF; }
 .feature.c-media .ico { --tint: #F2A6CB; }
 .feature.c-monitor .ico { --tint: var(--accent); }
+.feature.c-key .ico { --tint: #8EE3AB; }
 /* A highlighted card across the whole grid for what is new in this version. */
 .feature-wide {
   grid-column: 1 / -1;

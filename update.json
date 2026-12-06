@@ -1,0 +1,20 @@
+{
+  "build" : 9,
+  "minimumSystem" : "13.0",
+  "notes" : {
+    "en" : [
+      "Keyboard backlight: any edge can now change its brightness.",
+      "Speed for each edge on its own: slower and finer, or faster.",
+      "Automatic updates: EdgePad offers new versions and installs them in seconds."
+    ],
+    "uk" : [
+      "Підсвітка клавіатури: будь-який край може регулювати її яскравість.",
+      "Швидкість для кожного краю окремо: повільніше й точніше або швидше.",
+      "Автооновлення: EdgePad сам пропонує нову версію й ставить її за кілька секунд."
+    ]
+  },
+  "signature" : "hTuHa1UVIWgZhO8oYLsl1JG48xAtoSZsu2EXr1yzNS79iT35LvfBnO7XkxnBmamqrBp7d7HzsaOeAWJbEWWZAg==",
+  "size" : 1079597,
+  "url" : "https://edgepad.app/updates/EdgePad-1.6.zip",
+  "version" : "1.6"
+}

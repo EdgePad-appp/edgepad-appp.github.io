@@ -71,27 +71,28 @@
         "@id": "https://edgepad.app/#org"
       },
       "datePublished": "2026-11-17",
-      "dateModified": "2026-12-04"
+      "dateModified": "2026-12-06"
     },
     {
       "@type": "SoftwareApplication",
       "@id": "https://edgepad.app/#app",
       "name": "EdgePad",
-      "description": "EdgePad — утиліта для macOS, яка перетворює краї трекпада на повзунки: яскравість MacBook і зовнішнього монітора, гучність і перемотка музики й відео, а з верхніх кутів — попередній і наступний трек. 7 днів безкоштовно, далі $2 один раз.",
+      "description": "EdgePad — утиліта для macOS, яка перетворює краї трекпада на повзунки: яскравість MacBook і зовнішнього монітора, гучність, підсвітка клавіатури, перемотка музики й відео, а з верхніх кутів — попередній і наступний трек. 7 днів безкоштовно, далі $2 один раз.",
       "url": "https://edgepad.app/",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "macOS 13 or later",
-      "softwareVersion": "1.5",
-      "fileSize": "1.3 MB",
+      "softwareVersion": "1.6",
+      "fileSize": "1.5 MB",
       "downloadUrl": "https://edgepad.app/EdgePad.dmg",
       "image": "https://edgepad.app/assets/og-v2.jpg",
       "screenshot": "https://edgepad.app/assets/app-zones.jpg",
       "featureList": [
         "Яскравість MacBook і зовнішнього монітора з лівого краю трекпада",
         "Гучність з правого краю трекпада",
+        "Підсвітка клавіатури MacBook з будь-якого краю",
         "Перемотка музики й відео з нижнього краю",
         "Попередній і наступний трек з верхніх кутів",
-        "Звук прокрутки, налаштовні зони, індикатор як у системі"
+        "Звук прокрутки, налаштовні зони й швидкість кожного краю, індикатор як у системі"
       ],
       "author": {
         "@id": "https://edgepad.app/#org"
@@ -114,7 +115,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Display:wght@400;500&family=JetBrains+Mono:wght@500;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=20261203b">
+<link rel="stylesheet" href="/assets/site.css?v=20261206">
 </head>
 <body>
 
@@ -251,12 +252,17 @@
       <p class="section-lead">Жест починається, лише коли один палець торкається смуги біля краю й рухається вздовж неї, або коли ви двічі торкаєтеся верхнього кута. Усе інше трекпад робить як завжди.</p>
 
       <div class="features">
-        <article class="feature feature-wide c-monitor">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <article class="feature feature-wide c-key">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17.5h18M12 13.5V6M8.4 14.4 5.4 11.4M15.6 14.4l3-3"/></svg></span>
           <div>
-            <h3>Зовнішні монітори<span class="new">нове в 1.4</span></h3>
-            <p>Ліва смуга змінює яскравість того екрана, на якому курсор: MacBook чи монітора на столі. Більшість моніторів EdgePad регулює так само, як їхні власні кнопки, а решту затемнює програмно. Коли звук іде на монітор через HDMI чи DisplayPort, права смуга змінює гучність його динаміків.</p>
+            <h3>Підсвітка клавіатури<span class="new">нове в 1.6</span></h3>
+            <p>Будь-який край тепер може змінювати підсвітку клавіатури MacBook: ведіть пальцем, і вона плавно стає яскравішою чи тьмянішою, а індикатор показує рівень. Швидкість тепер своя для кожного краю, від повільної й точної до швидкої. А нові версії EdgePad пропонує й установлює сам.</p>
           </div>
+        </article>
+        <article class="feature c-monitor">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+          <h3>Зовнішні монітори</h3>
+          <p>Ліва смуга змінює яскравість екрана, на якому курсор: MacBook чи монітора на столі. Коли звук іде на монітор через HDMI чи DisplayPort, права смуга змінює гучність його динаміків.</p>
         </article>
         <article class="feature c-seek">
           <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6v12l8.5-6zM12.5 6v12L21 12z"/></svg></span>
@@ -268,15 +274,10 @@
           <h3>Треки з верхніх кутів</h3>
           <p>Двічі торкніться лівого кута, щоб увімкнути попередній трек, правого для наступного. Дію кожного кута можна змінити.</p>
         </article>
-        <article class="feature c-vol">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h2M7 8v8M11 5v14M15 8v8M19 10v4M21 12h0"/></svg></span>
-          <h3>Звук прокрутки</h3>
-          <p>Тихе клацання на кожному кроці. Що вищий рівень, то вищий звук. Гучність клацань регулюється.</p>
-        </article>
         <article class="feature c-bright">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16M20 4v16M8 12h8M10.5 9.5 8 12l2.5 2.5M13.5 9.5 16 12l-2.5 2.5"/></svg></span>
           <h3>Зони під вашу руку</h3>
-          <p>Ширина кожного краю від <span class="unit">3</span> до <span class="unit">40 %</span>, розмір кутів від <span class="unit">8</span> до <span class="unit">30 мм</span>. Поруч видно, скільки це на вашому трекпаді.</p>
+          <p>Ширина кожного краю від <span class="unit">3</span> до <span class="unit">40 %</span> і своя швидкість, розмір кутів від <span class="unit">8</span> до <span class="unit">30 мм</span>. Поруч видно, скільки це на вашому трекпаді.</p>
         </article>
         <article class="feature c-vol">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3l13 7-6 1.5L9 18z"/><path d="M14 14l4 4"/></svg></span>
@@ -285,8 +286,8 @@
         </article>
         <article class="feature c-bright">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="4"/><path d="M7 12h6"/></svg></span>
-          <h3>Індикатор як у системі</h3>
-          <p>Рівень, шкала часу треку чи назва дії внизу екрана. Курсор під час жесту стоїть на місці.</p>
+          <h3>Індикатор і звук як у системі</h3>
+          <p>Рівень, шкала часу треку чи назва дії внизу екрана й тихе клацання на кожному кроці. Курсор під час жесту стоїть на місці.</p>
         </article>
       </div>
     </div>
@@ -303,7 +304,7 @@
           <button type="button" role="tab" id="tab-corners" aria-selected="false" aria-controls="app-shot" data-tab="corners">Кути</button>
           <button type="button" role="tab" id="tab-feedback" aria-selected="false" aria-controls="app-shot" data-tab="feedback">Відгук</button>
         </div>
-        <p class="tab-text" id="tabText">Дія і ширина кожного краю, швидкість повзунків і крок перемотки.</p>
+        <p class="tab-text" id="tabText">Дія, ширина і швидкість кожного краю та крок перемотки.</p>
 
         <div class="huds">
           <h3>Індикатор на екрані</h3>
@@ -404,7 +405,7 @@
         </details>
         <details>
           <summary>Як оновити EdgePad?</summary>
-          <p>Завантажте нову версію з цього сайту, відкрийте образ і перетягніть EdgePad у «Програми» на місце старого. Можна й простіше: відкрийте EdgePad прямо з образу, і він сам переміститься. Ліцензія, пробний період і налаштування зберігаються, ключ вводити знову не треба. Після оновлення macOS вважає EdgePad новою програмою, тож увімкніть його ще раз у «Системних параметрах» → «Приватність і безпека» → «Універсальний доступ». Якщо перемикач уже ввімкнений, а кути не працюють, приберіть EdgePad зі списку кнопкою «−» і відкрийте його знову.</p>
+          <p>З версії 1.6 EdgePad оновлюється сам: раз на день перевіряє, чи вийшла нова версія, і пропонує її встановити. Перевірити вручну можна в меню EdgePad → «Перевірити оновлення…». Кожне оновлення підписане, тож EdgePad установлює лише справжні версії з цього сайту. Якщо у вас 1.5 чи старіша, один раз завантажте нову версію тут, відкрийте образ і перетягніть EdgePad у «Програми» на місце старого або просто відкрийте його з образу, і він переміститься сам. Ліцензія, пробний період і налаштування зберігаються. Після оновлення macOS вважає EdgePad новою програмою, тож увімкніть його ще раз у «Системних параметрах» → «Приватність і безпека» → «Універсальний доступ». Якщо перемикач уже ввімкнений, а кути не працюють, приберіть EdgePad зі списку кнопкою «−» і відкрийте його знову.</p>
         </details>
         <details>
           <summary>Що буде, коли закінчиться пробний період?</summary>
@@ -429,6 +430,10 @@
         <details>
           <summary>Як перемкнути трек?</summary>
           <p>Двічі торкніться або клацніть у лівому верхньому куті трекпада, щоб увімкнути попередній трек, у правому для наступного. Одиночне торкання в куті працює як звичайне клацання, лише на мить пізніше.</p>
+        </details>
+        <details>
+          <summary>Як регулювати підсвітку клавіатури?</summary>
+          <p>На вкладці «Краї» виберіть для будь-якого краю дію «Підсвітка клавіатури» і ведіть уздовж нього пальцем. Це працює з вбудованою клавіатурою MacBook, у якої є підсвітка. Там само можна змінити швидкість.</p>
         </details>
         <details>
           <summary>Навіщо дозвіл «Універсальний доступ»?</summary>
@@ -469,7 +474,7 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="/assets/price.js"></script>
-<script src="/assets/site.js"></script>
+<script src="/assets/site.js?v=20261206"></script>
 <!-- Cloudflare Web Analytics: page views without cookies --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "61bad66f031142b1a71217af0bf0dab3"}'></script>
 </body>
 </html>

@@ -5,9 +5,10 @@
   // у корені сайту і змініть тут номер версії та розмір у мегабайтах.
   // Номер версії й дата також є в структурованих даних (softwareVersion, dateModified)
   // у index.html та en/index.html, у llms.txt і в lastmod у sitemap.xml.
+  // Для автооновлення в самій програмі ../publish-update.sh пише update.json і updates/.
   const RELEASE = {
-    version: '1.5',
-    sizeMB: 1.4,
+    version: '1.6',
+    sizeMB: 1.5,
     file: '/EdgePad.dmg',
   };
   // Продаж. checkout — посилання на оплату з Creem (Products → EdgePad → Share).
@@ -30,7 +31,7 @@
     siteCopied: 'Site link copied',
     shareText: 'Brightness, volume, scrubbing and tracks from the edges of your Mac trackpad',
     tabs: {
-      zones: ['EdgePad settings window, Edges tab', 'The action and width of each edge, slider speed and scrub step.'],
+      zones: ['EdgePad settings window, Edges tab', 'The action, width and speed of each edge, and the scrub step.'],
       corners: ['EdgePad settings window, Corners tab', 'An action for each top corner and the corner size in millimeters.'],
       feedback: ['EdgePad settings window, Feedback tab', 'Scroll sound, haptic feedback, the on-screen indicator and pointer lock.'],
     },
@@ -51,7 +52,7 @@
     siteCopied: 'Посилання на сайт скопійовано',
     shareText: 'Яскравість, гучність, перемотка і треки з країв трекпада Mac',
     tabs: {
-      zones: ['Вікно налаштувань EdgePad, вкладка «Краї»', 'Дія і ширина кожного краю, швидкість повзунків і крок перемотки.'],
+      zones: ['Вікно налаштувань EdgePad, вкладка «Краї»', 'Дія, ширина і швидкість кожного краю та крок перемотки.'],
       corners: ['Вікно налаштувань EdgePad, вкладка «Кути»', 'Дія для кожного верхнього кута та їхній розмір у міліметрах.'],
       feedback: ['Вікно налаштувань EdgePad, вкладка «Відгук»', 'Звук прокрутки, тактильний відгук, індикатор на екрані та фіксація курсора.'],
     },
