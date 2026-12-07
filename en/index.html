@@ -111,7 +111,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Display:wght@400;500&family=JetBrains+Mono:wght@500;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=20261207">
+<link rel="stylesheet" href="/assets/site.css?v=20261207c">
 </head>
 <body>
 
@@ -208,13 +208,14 @@
           </div>
         </div>
 
-        <div class="pad" id="pad" role="img" aria-label="Trackpad demo: press and drag along a colored strip, or double-click a corner">
-          <div class="zone left"><span>Brightness ↕</span></div>
-          <div class="zone right"><span>Volume ↕</span></div>
-          <div class="zone bottom"><span>Scrub ↔</span></div>
-          <div class="corner left" id="cornerLeft"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2.4v14H6zM20 5v14L9.5 12z"/></svg></div>
-          <div class="corner right" id="cornerRight"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.6 5H18v14h-2.4zM4 5l10.5 7L4 19z"/></svg></div>
-          <p class="pad-hint">Drag along a colored strip or double-click a corner</p>
+        <div class="pad" id="pad" role="img" aria-label="Trackpad demo: brightness on the left, volume on the right, keyboard backlight along the top, scrubbing along the bottom, tracks in the top corners. Slide a finger along an edge or tap a corner twice">
+          <div class="zone left"><span>Brightness <i>↕</i></span></div>
+          <div class="zone right"><span>Volume <i>↕</i></span></div>
+          <div class="zone top"><span>Keyboard backlight <i>↔</i></span></div>
+          <div class="zone bottom"><span>Scrubbing <i>↔</i></span></div>
+          <div class="corner left" id="cornerLeft" title="Previous track"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2.4v14H6zM20 5v14L9.5 12z"/></svg></div>
+          <div class="corner right" id="cornerRight" title="Next track"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.6 5H18v14h-2.4zM4 5l10.5 7L4 19z"/></svg></div>
+          <p class="pad-hint"><span>Slide a finger along an edge</span><span>Tap a corner twice to change the track</span></p>
           <div class="finger" id="finger"></div>
         </div>
 
@@ -227,6 +228,7 @@
             Sound
           </button>
         </div>
+        <p class="pad-note">You can change what each edge and corner does in EdgePad’s settings. Keyboard backlight goes on the top edge, on the Edges tab.</p>
       </div>
     </div>
   </section>
@@ -235,7 +237,7 @@
     <div class="wrap">
       <ol class="steps">
         <li><span class="n">1</span><div><b>Touch a zone</b><p>Rest a finger on the colored strip next to an edge of the trackpad.</p></div></li>
-        <li><span class="n">2</span><div><b>Slide along the edge</b><p>Up or down on the sides, left or right along the bottom. Every step makes a soft click.</p></div></li>
+        <li><span class="n">2</span><div><b>Slide along the edge</b><p>Up or down on the sides, left or right along the top and bottom. Every step makes a soft click.</p></div></li>
         <li><span class="n">3</span><div><b>Let go</b><p>The pointer stays exactly where it was before the gesture.</p></div></li>
       </ol>
     </div>
@@ -475,7 +477,7 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="/assets/price.js"></script>
-<script src="/assets/site.js?v=20261207b"></script>
+<script src="/assets/site.js?v=20261207c"></script>
 <!-- Cloudflare Web Analytics: page views without cookies --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "61bad66f031142b1a71217af0bf0dab3"}'></script>
 </body>
 </html>

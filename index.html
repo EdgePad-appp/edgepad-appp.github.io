@@ -115,7 +115,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Display:wght@400;500&family=JetBrains+Mono:wght@500;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=20261207">
+<link rel="stylesheet" href="/assets/site.css?v=20261207c">
 </head>
 <body>
 
@@ -212,13 +212,14 @@
           </div>
         </div>
 
-        <div class="pad" id="pad" role="img" aria-label="Демо трекпада: затисніть і ведіть по кольоровій смузі або двічі клацніть у куті">
-          <div class="zone left"><span>Яскравість ↕</span></div>
-          <div class="zone right"><span>Гучність ↕</span></div>
-          <div class="zone bottom"><span>Перемотка ↔</span></div>
-          <div class="corner left" id="cornerLeft"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2.4v14H6zM20 5v14L9.5 12z"/></svg></div>
-          <div class="corner right" id="cornerRight"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.6 5H18v14h-2.4zM4 5l10.5 7L4 19z"/></svg></div>
-          <p class="pad-hint">Ведіть по кольоровій смузі або двічі клацніть у куті</p>
+        <div class="pad" id="pad" role="img" aria-label="Демо трекпада: ліворуч яскравість, праворуч гучність, угорі підсвітка клавіатури, внизу перемотка, у верхніх кутах треки. Ведіть пальцем уздовж краю або двічі торкніться кута">
+          <div class="zone left"><span>Яскравість <i>↕</i></span></div>
+          <div class="zone right"><span>Гучність <i>↕</i></span></div>
+          <div class="zone top"><span>Підсвітка клавіатури <i>↔</i></span></div>
+          <div class="zone bottom"><span>Перемотка <i>↔</i></span></div>
+          <div class="corner left" id="cornerLeft" title="Попередній трек"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2.4v14H6zM20 5v14L9.5 12z"/></svg></div>
+          <div class="corner right" id="cornerRight" title="Наступний трек"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.6 5H18v14h-2.4zM4 5l10.5 7L4 19z"/></svg></div>
+          <p class="pad-hint"><span>Ведіть пальцем уздовж краю</span><span>Двічі торкніться кута, щоб змінити трек</span></p>
           <div class="finger" id="finger"></div>
         </div>
 
@@ -231,6 +232,7 @@
             Звук
           </button>
         </div>
+        <p class="pad-note">Дію кожного краю й кута можна змінити в налаштуваннях EdgePad. Підсвітку клавіатури вмикають для верхнього краю на вкладці «Краї».</p>
       </div>
     </div>
   </section>
@@ -239,7 +241,7 @@
     <div class="wrap">
       <ol class="steps">
         <li><span class="n">1</span><div><b>Торкніться зони</b><p>Покладіть палець у кольорову смугу біля краю трекпада.</p></div></li>
-        <li><span class="n">2</span><div><b>Ведіть уздовж краю</b><p>Збоку вгору чи вниз, знизу вліво чи вправо. На кожному кроці тихо клацає.</p></div></li>
+        <li><span class="n">2</span><div><b>Ведіть уздовж краю</b><p>Збоку вгору чи вниз, угорі й унизу вліво чи вправо. На кожному кроці тихо клацає.</p></div></li>
         <li><span class="n">3</span><div><b>Відпустіть</b><p>Курсор залишиться там, де був до жесту.</p></div></li>
       </ol>
     </div>
@@ -475,7 +477,7 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="/assets/price.js"></script>
-<script src="/assets/site.js?v=20261207b"></script>
+<script src="/assets/site.js?v=20261207c"></script>
 <!-- Cloudflare Web Analytics: page views without cookies --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "61bad66f031142b1a71217af0bf0dab3"}'></script>
 </body>
 </html>

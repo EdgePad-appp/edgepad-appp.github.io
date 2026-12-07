@@ -44,6 +44,7 @@
     prev: 'Previous track',
     brightness: 'Brightness',
     volume: 'Volume',
+    keyboard: 'Keyboard backlight',
   } : {
     size: `${String(RELEASE.sizeMB).replace('.', ',')} МБ`,
     pct: (n) => `${n} %`,
@@ -65,6 +66,7 @@
     prev: 'Попередній трек',
     brightness: 'Яскравість',
     volume: 'Гучність',
+    keyboard: 'Підсвітка клавіатури',
   };
 
   // Перемикач мови запамʼятовує вибір, і головна сторінка далі сама відкриває англійську.
@@ -147,7 +149,8 @@
   // ------------------------------------------------------------------
   // Демо трекпада. Логіка та сама, що в програмі: жест вмикається, коли палець
   // торкається смуги й рухається вздовж краю (≥ 3 мм); подвійне торкання кута
-  // перемикає трек.
+  // перемикає трек. Верхній край показує підсвітку клавіатури: у програмі її вмикають
+  // для будь-якого краю, а тут вона на верхньому, як радимо в налаштуваннях.
   const pad = $('pad');
   const finger = $('finger');
   const dimmer = $('dimmer');
@@ -158,10 +161,10 @@
   const zones = {
     left: pad.querySelector('.zone.left'),
     right: pad.querySelector('.zone.right'),
+    top: pad.querySelector('.zone.top'),
     bottom: pad.querySelector('.zone.bottom'),
   };
   const corners = { left: $('cornerLeft'), right: $('cornerRight') };
-  const GLOW = { left: 'rgba(255,106,61,.75)', right: 'rgba(47,107,255,.75)', bottom: 'rgba(139,92,246,.8)' };
 
   const MM = { w: 124.8, h: 76.8 };           // трекпад, на якому робили EdgePad
   const LOCK_MM = 3, GIVE_UP_MM = 9, RATIO = 1.5, RANGE_MM = 50, STEP_MM = 10, SEEK_S = 5, DETENTS = 16;
@@ -172,7 +175,10 @@
     { title: T.tracks[1], dur: 231, sky: ['#04051A', '#14205A', '#3A3F9E', '#7A6BFF'], sun: '#C9D4FF' },
     { title: T.tracks[2], dur: 263, sky: ['#1A2C4F', '#3D6A9E', '#F2A07B', '#FFE3A3'], sun: '#FFF0B8' },
   ];
-  const S = { zw: 0.10, bright: 0.86, vol: 0.45, t: 84, track: 0, cx: 0.62, cy: 0.38 };
+  const S = { zw: 0.10, bright: 0.86, vol: 0.45, kb: 0.4, t: 84, track: 0, cx: 0.62, cy: 0.38 };
+  /** Edges that change a level, and the key of that level in S. */
+  const LEVEL = { left: 'bright', right: 'vol', top: 'kb' };
+  const alongX = (edge) => edge === 'bottom' || edge === 'top';
 
   const ICON = {
     sun: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>',
@@ -182,6 +188,7 @@
     prev: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2.4v14H6zM20 5v14L9.5 12z"/></svg>',
     fwd: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 6v12l8.5-6zM12.5 6v12L21 12z"/></svg>',
     back: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 6v12l-8.5-6zM11.5 6v12L3 12z"/></svg>',
+    kb: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 18h10M12 6.5v3M6.2 8.7l1.9 1.9M17.8 8.7l-1.9 1.9M4 14h2.6M17.4 14H20"/></svg>',
   };
 
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
@@ -270,6 +277,12 @@
     hud.classList.add('show');
     clearTimeout(hudTimer);
   }
+  function showLevel(key) {
+    const value = S[key];
+    if (key === 'bright') showCompact('bright', ICON.sun, T.brightness, value);
+    else if (key === 'vol') showCompact('vol', value < 0.005 ? ICON.mute : ICON.vol, T.volume, value);
+    else showCompact('kb', ICON.kb, T.keyboard, value);
+  }
   function hideHudSoon(ms = 900) {
     clearTimeout(hudTimer);
     hudTimer = setTimeout(() => hud.classList.remove('show'), ms);
@@ -301,6 +314,7 @@
     if (x <= z) out.push('left');
     if (x >= 1 - z) out.push('right');
     if (y <= z) out.push('bottom');
+    if (y >= 1 - z) out.push('top');
     return out;
   }
   function cornerAt(x, y) {
@@ -310,10 +324,9 @@
     return null;
   }
 
-  function placeFinger(x, y, on, edge) {
+  function placeFinger(x, y, on) {
     finger.style.left = (x * 100).toFixed(2) + '%';
     finger.style.top = ((1 - y) * 100).toFixed(2) + '%';
-    finger.style.setProperty('--glow', edge ? GLOW[edge] : 'rgba(255,255,255,.4)');
     finger.classList.toggle('show', on);
   }
 
@@ -368,13 +381,12 @@
   function activate(edge, x, y) {
     g.phase = 'active';
     g.edge = edge;
-    g.along = edge === 'bottom' ? x : y;
+    g.along = alongX(edge) ? x : y;
     cursor.classList.remove('live');
     S.cx = g.ccx;           // EdgePad повертає курсор туди, де він був на початку дотику
     S.cy = g.ccy;
     zones[edge].classList.add('on');
-    if (edge === 'left') showCompact('bright', ICON.sun, T.brightness, S.bright);
-    else if (edge === 'right') showCompact('vol', S.vol < 0.005 ? ICON.mute : ICON.vol, T.volume, S.vol);
+    if (LEVEL[edge]) showLevel(LEVEL[edge]);
     else { g.seekStart = S.t; g.offset = 0; showSeek(0, S.t, S.t, TRACKS[S.track].dur); }
   }
 
@@ -394,7 +406,7 @@
         if (vertical === null) {
           if (d >= GIVE_UP_MM) g.phase = 'cursor';
         } else {
-          const match = g.cands.filter((e) => (e !== 'bottom') === vertical);
+          const match = g.cands.filter((e) => !alongX(e) === vertical);
           if (match.length) activate(match[0], x, y);
           else g.phase = 'cursor';
         }
@@ -402,11 +414,11 @@
     } else if (g.phase === 'cursor') {
       moveCursor(x, y);
     } else if (g.phase === 'active') {
-      const along = g.edge === 'bottom' ? x : y;
-      const deltaMM = (along - g.along) * (g.edge === 'bottom' ? MM.w : MM.h);
+      const along = alongX(g.edge) ? x : y;
+      const deltaMM = (along - g.along) * (alongX(g.edge) ? MM.w : MM.h);
       g.along = along;
-      if (g.edge === 'left' || g.edge === 'right') {
-        const key = g.edge === 'left' ? 'bright' : 'vol';
+      if (LEVEL[g.edge]) {
+        const key = LEVEL[g.edge];
         const minimum = key === 'bright' ? 0.06 : 0;
         const old = S[key];
         const value = clamp(old + deltaMM / RANGE_MM, minimum, 1);
@@ -415,8 +427,7 @@
             (Math.trunc(value * DETENTS) !== Math.trunc(old * DETENTS) || value === 1 || value === minimum)) {
           tick(value);
         }
-        if (key === 'bright') showCompact('bright', ICON.sun, T.brightness, value);
-        else showCompact('vol', value < 0.005 ? ICON.mute : ICON.vol, T.volume, value);
+        showLevel(key);
       } else {
         const duration = TRACKS[S.track].dur;
         const before = Math.trunc(g.offset / SEEK_S);
@@ -428,7 +439,7 @@
         showSeek(g.offset, target, g.seekStart, duration);
       }
     }
-    placeFinger(x, y, true, g.phase === 'active' ? g.edge : null);
+    placeFinger(x, y, true);
     g.lx = x;
     g.ly = y;
   }
@@ -518,6 +529,8 @@
       { path: [[side, 0.70], [side, 0.28], [side, 0.68]], dur: 2600 },          // яскравість
       { wait: 700 },
       { path: [[1 - side, 0.26], [1 - side, 0.70], [1 - side, 0.42]], dur: 2400 }, // гучність
+      { wait: 700 },
+      { path: [[0.34, 1 - side], [0.70, 1 - side], [0.50, 1 - side]], dur: 2400 }, // підсвітка клавіатури
       { wait: 700 },
       { path: [[0.22, side], [0.78, side], [0.48, side]], dur: 2800 },           // перемотка
       { wait: 900 },
