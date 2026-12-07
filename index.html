@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>EdgePad · краї трекпада стають повзунками</title>
-<meta name="description" content="EdgePad для macOS: яскравість MacBook і зовнішнього монітора, гучність і перемотка з країв трекпада, а треки з його верхніх кутів. 7 днів безкоштовно.">
-<meta name="theme-color" content="#0A0A12">
+<title>EdgePad: керуйте MacBook краями трекпада</title>
+<meta name="description" content="EdgePad для macOS: ведіть пальцем уздовж краю трекпада, щоб змінити яскравість MacBook чи монітора, гучність або перемотати музику й відео. 7 днів безкоштовно, далі $2 один раз.">
+<meta name="theme-color" content="#000000">
 <script>
   // Хто вже вибрав англійську, тому головна одразу відкриває /en/.
   try { if (localStorage.getItem('edgepad.lang') === 'en') location.replace('/en/' + location.hash); } catch (e) {}
@@ -20,7 +20,7 @@
 <meta property="og:locale" content="uk_UA">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="EdgePad">
-<meta property="og:description" content="Яскравість, гучність, перемотка і треки з країв трекпада. Утиліта для macOS.">
+<meta property="og:description" content="Яскравість, гучність і перемотка одним пальцем по краю трекпада. Утиліта для macOS.">
 <meta property="og:image" content="https://edgepad.app/assets/og-v2.jpg">
 <meta property="og:url" content="https://edgepad.app/">
 <meta property="og:image:width" content="1200">
@@ -59,7 +59,7 @@
       "@type": "WebPage",
       "@id": "https://edgepad.app/#webpage",
       "url": "https://edgepad.app/",
-      "name": "EdgePad · краї трекпада стають повзунками",
+      "name": "EdgePad: керуйте MacBook краями трекпада",
       "inLanguage": "uk",
       "isPartOf": {
         "@id": "https://edgepad.app/#website"
@@ -114,8 +114,8 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Display:wght@400;500&family=JetBrains+Mono:wght@500;600&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=20261207c">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=20261208a">
 </head>
 <body>
 
@@ -126,10 +126,9 @@
       EdgePad
     </a>
     <nav class="nav" aria-label="Розділи">
-      <a href="#demo">Демо</a>
       <a href="#features">Можливості</a>
-      <a href="#app">Застосунок</a>
-      <a href="#buy">Ціна</a>
+      <a href="#app">Налаштування</a>
+      <a href="#buy">Як купити</a>
       <a href="#install">Встановлення</a>
       <a href="#faq">Питання</a>
     </nav>
@@ -143,31 +142,22 @@
 
 <main id="top">
   <section class="hero" aria-labelledby="hero-title">
-    <div class="aurora"></div>
-    <div class="grain"></div>
     <div class="wrap">
       <div>
         <div class="badges">
-          <span class="chip"><span class="edges" aria-hidden="true"><i></i><i></i><i></i></span>Утиліта для macOS · <b>версія <span data-version>1.1</span></b></span>
           <a class="sale" href="#buy" data-sale>Знижка до 1 січня: <b>$2</b> замість <s>$3.99</s></a>
         </div>
-        <h1 id="hero-title">
-          <span class="w w-bright">Яскравість.</span>
-          <span class="w w-vol">Гучність.</span>
-          <span class="w w-seek">Перемотка.</span>
-          <span class="w w-media">Треки.</span>
-        </h1>
-        <p class="hero-lead">Одним пальцем по краю трекпада.</p>
-        <p class="hero-text">EdgePad перетворює краї трекпада на повзунки, а верхні кути на кнопки треків. Ліва смуга керує яскравістю MacBook чи зовнішнього монітора, права гучністю, нижня перемотує музику й відео. Тапи, кліки й жести кількома пальцями працюють як раніше.</p>
+        <h1 id="hero-title">Керуйте MacBook краями трекпада</h1>
+        <p class="hero-lead">Ліворуч яскравість, праворуч гучність, унизу перемотка.</p>
+        <p class="hero-text">Просто ведіть пальцем уздовж краю трекпада. Подвійне торкання верхнього кута перемикає трек. Кліки, прокрутка й жести працюють як раніше.</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="/download/">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>
-            Спробувати безкоштовно
-            <span class="tag"><span data-size>2,3 МБ</span></span>
+            Завантажити безкоштовно
           </a>
-          <a class="btn btn-ghost" href="#buy"><span>Купити · <span data-price>$2</span></span></a>
+          <a class="btn btn-ghost" href="#buy"><span>Купити за <span data-price>$2</span></span></a>
         </div>
-        <p class="meta"><span>7 днів безкоштовно</span><span>macOS 13 і новіші</span><span>Apple Silicon та Intel</span><span>Українська та англійська</span></p>
+        <p class="meta">7 днів безкоштовно, без картки. Потім <span data-price>$2</span> один раз, без підписки. Для macOS 13 і новіших, <span data-size>1,5 МБ</span>.</p>
       </div>
 
       <div class="device" id="demo">
@@ -224,7 +214,7 @@
         </div>
 
         <div class="controls">
-          <label for="zw">Ширина зон</label>
+          <label for="zw">Ширина країв</label>
           <input id="zw" type="range" min="3" max="40" value="10">
           <output id="zwOut" for="zw">10 % · 12 мм</output>
           <button class="sound" id="sound" type="button" aria-pressed="true">
@@ -232,64 +222,56 @@
             Звук
           </button>
         </div>
-        <p class="pad-note">Дію кожного краю й кута можна змінити в налаштуваннях EdgePad. Підсвітку клавіатури вмикають для верхнього краю на вкладці «Краї».</p>
+        <p class="pad-note">Що робить кожен край і кут, ви вибираєте в налаштуваннях EdgePad. Підсвітку клавіатури вмикають на вкладці «Краї».</p>
       </div>
     </div>
   </section>
 
-  <section class="how" aria-label="Як це працює">
+  <section class="how" aria-label="Як користуватися">
     <div class="wrap">
       <ol class="steps">
-        <li><span class="n">1</span><div><b>Торкніться зони</b><p>Покладіть палець у кольорову смугу біля краю трекпада.</p></div></li>
-        <li><span class="n">2</span><div><b>Ведіть уздовж краю</b><p>Збоку вгору чи вниз, угорі й унизу вліво чи вправо. На кожному кроці тихо клацає.</p></div></li>
-        <li><span class="n">3</span><div><b>Відпустіть</b><p>Курсор залишиться там, де був до жесту.</p></div></li>
+        <li><span class="n">1</span><div><b>Покладіть палець біля краю</b><p>На вузьку смугу вздовж краю трекпада. Її ширину можна змінити.</p></div></li>
+        <li><span class="n">2</span><div><b>Ведіть уздовж краю</b><p>По боках угору чи вниз, унизу вліво чи вправо. Внизу екрана видно рівень.</p></div></li>
+        <li><span class="n">3</span><div><b>Відпустіть</b><p>Готово. Курсор лишається там, де був.</p></div></li>
       </ol>
     </div>
   </section>
 
   <section class="section" id="features" aria-labelledby="features-title">
     <div class="wrap">
-      <span class="eyebrow"><span class="edges" aria-hidden="true"><i></i><i></i><i></i></span>Можливості</span>
-      <h2 id="features-title">Вмикається тоді, коли ви цього хочете</h2>
-      <p class="section-lead">Жест починається, лише коли один палець торкається смуги біля краю й рухається вздовж неї, або коли ви двічі торкаєтеся верхнього кута. Усе інше трекпад робить як завжди.</p>
+      <h2 id="features-title">Що вміє EdgePad</h2>
+      <p class="section-lead">Кожен край і кут трекпада має свою дію, і її можна змінити. Решта трекпада працює як завжди.</p>
 
       <div class="features">
-        <article class="feature feature-wide c-key">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17.5h18M12 13.5V6M8.4 14.4 5.4 11.4M15.6 14.4l3-3"/></svg></span>
-          <div>
-            <h3>Підсвітка клавіатури<span class="new">нове в 1.6</span></h3>
-            <p>Будь-який край тепер може змінювати підсвітку клавіатури MacBook: ведіть пальцем, і вона плавно стає яскравішою чи тьмянішою, а індикатор показує рівень. Швидкість тепер своя для кожного краю, від повільної й точної до швидкої. А нові версії EdgePad пропонує й установлює сам.</p>
-          </div>
+        <article class="feature">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></span>
+          <h3>Яскравість з лівого краю</h3>
+          <p>Для екрана MacBook і зовнішнього монітора. Змінюється той екран, на якому курсор.</p>
         </article>
-        <article class="feature c-monitor">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
-          <h3>Зовнішні монітори</h3>
-          <p>Ліва смуга змінює яскравість екрана, на якому курсор: MacBook чи монітора на столі. Коли звук іде на монітор через HDMI чи DisplayPort, права смуга змінює гучність його динаміків.</p>
+        <article class="feature">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/></svg></span>
+          <h3>Гучність з правого краю</h3>
+          <p>Звук Mac, а коли він іде на монітор через HDMI чи DisplayPort, то динаміки монітора.</p>
         </article>
-        <article class="feature c-seek">
+        <article class="feature">
           <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 6v12l8.5-6zM12.5 6v12L21 12z"/></svg></span>
-          <h3>Перемотка музики й відео</h3>
-          <p>Spotify, Музика, QuickTime і VLC перемотуються напряму, навіть у фоні, з точним часом на шкалі. Відео в браузері перемотується клавішами <kbd>←</kbd> <kbd>→</kbd>.</p>
+          <h3>Перемотка з нижнього краю</h3>
+          <p>Spotify, Музика, QuickTime і VLC перемотуються навіть у фоні. Відео в браузері перемотується клавішами <kbd>←</kbd> <kbd>→</kbd>.</p>
         </article>
-        <article class="feature c-media">
+        <article class="feature">
           <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M15.6 5H18v14h-2.4zM4 5l10.5 7L4 19z"/></svg></span>
-          <h3>Треки з верхніх кутів</h3>
-          <p>Двічі торкніться лівого кута, щоб увімкнути попередній трек, правого для наступного. Дію кожного кута можна змінити.</p>
+          <h3>Попередній і наступний трек</h3>
+          <p>Двічі торкніться лівого верхнього кута, щоб увімкнути попередній трек, правого для наступного.</p>
         </article>
-        <article class="feature c-bright">
+        <article class="feature">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17.5h18M12 13.5V6M8.4 14.4 5.4 11.4M15.6 14.4l3-3"/></svg></span>
+          <h3>Підсвітка клавіатури<span class="new">нове в 1.6</span></h3>
+          <p>Будь-який край може змінювати підсвітку клавіатури MacBook. Увімкніть її для потрібного краю на вкладці «Краї».</p>
+        </article>
+        <article class="feature">
           <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16M20 4v16M8 12h8M10.5 9.5 8 12l2.5 2.5M13.5 9.5 16 12l-2.5 2.5"/></svg></span>
-          <h3>Зони під вашу руку</h3>
-          <p>Ширина кожного краю від <span class="unit">3</span> до <span class="unit">40 %</span> і своя швидкість, розмір кутів від <span class="unit">8</span> до <span class="unit">30 мм</span>. Поруч видно, скільки це на вашому трекпаді.</p>
-        </article>
-        <article class="feature c-vol">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3l13 7-6 1.5L9 18z"/><path d="M14 14l4 4"/></svg></span>
-          <h3>Звичайна робота не змінюється</h3>
-          <p>Тапи, кліки, прокрутка й жести кількома пальцями працюють як завжди. Дотик долонею під час набору тексту ігнорується.</p>
-        </article>
-        <article class="feature c-bright">
-          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="4"/><path d="M7 12h6"/></svg></span>
-          <h3>Індикатор і звук як у системі</h3>
-          <p>Рівень, шкала часу треку чи назва дії внизу екрана й тихий звук на кожному кроці: клацання, крапля, дерево чи скло. Курсор під час жесту стоїть на місці.</p>
+          <h3>Під вашу руку</h3>
+          <p>Ширина кожного краю від <span class="unit">3</span> до <span class="unit">40 %</span>, своя швидкість, розмір кутів від <span class="unit">8</span> до <span class="unit">30 мм</span> і чотири звуки на вибір.</p>
         </article>
       </div>
     </div>
@@ -298,9 +280,8 @@
   <section class="section app" id="app" aria-labelledby="app-title">
     <div class="wrap app-grid">
       <div>
-        <span class="eyebrow"><span class="edges" aria-hidden="true"><i></i><i></i><i></i></span>Застосунок</span>
-        <h2 id="app-title">Налаштування, у яких видно трекпад</h2>
-        <p class="section-lead">Превʼю показує кожну зону, кути й місце, де зараз лежить палець. Усе розкладено на пʼять вкладок.</p>
+        <h2 id="app-title">Усі налаштування в одному вікні</h2>
+        <p class="section-lead">Відкрийте їх зі значка EdgePad у рядку меню. Згори видно ваш трекпад: кожен край, кути й де зараз палець.</p>
         <div class="tabs" role="tablist" aria-label="Вкладки налаштувань">
           <button type="button" role="tab" id="tab-zones" aria-selected="true" aria-controls="app-shot" data-tab="zones">Краї</button>
           <button type="button" role="tab" id="tab-corners" aria-selected="false" aria-controls="app-shot" data-tab="corners">Кути</button>
@@ -310,7 +291,7 @@
 
         <div class="huds">
           <h3>Індикатор на екрані</h3>
-          <p>Зʼявляється внизу екрана під час жесту і зникає, щойно ви відпускаєте палець.</p>
+          <p>Під час жесту внизу екрана видно рівень або шкалу часу треку. Відпустіть палець, і він зникне.</p>
           <div class="hud-shots">
             <img class="w460" src="/assets/hud-seek.png" width="460" height="112" alt="Індикатор перемотки: трек «Нічне місто», шкала часу і позначка +25 секунд" loading="lazy">
             <img class="w340" src="/assets/hud-volume.png" width="340" height="74" alt="Індикатор гучності на 62 відсотки" loading="lazy">
@@ -326,17 +307,17 @@
 
   <section class="section" id="buy" aria-labelledby="buy-title" style="padding-bottom: 0">
     <div class="wrap">
-      <span class="eyebrow"><span class="edges" aria-hidden="true"><i></i><i></i><i></i></span>Ціна</span>
-      <h2 id="buy-title">Купіть один раз і користуйтеся завжди</h2>
+      <h2 id="buy-title">Як купити EdgePad</h2>
+      <p class="section-lead">Пробна і повна версія — це одна програма. Після оплати ви вставляєте в неї ключ, і вона працює без обмежень.</p>
       <div class="price-card">
         <div>
           <div class="price"><b data-price>$2</b><s data-sale aria-label="Звичайна ціна $3.99">$3.99</s><span>один раз, без підписки</span></div>
-          <p class="sale-note" data-sale>Ціна зі знижкою діє до 1 січня 2027 року, далі EdgePad коштуватиме $3.99. Ключ, куплений зараз, працює завжди, доплачувати нічого не треба.</p>
+          <p class="sale-note" data-sale>Знижка діє до 1 січня 2027 року, потім ціна буде $3.99. Куплений ключ працює завжди.</p>
           <ul class="price-list">
-            <li>Усе, що вміє EdgePad: краї, кути, перемотка, звук і тактильний відгук</li>
+            <li>Усі можливості EdgePad</li>
             <li>Один ключ на три ваші Mac</li>
             <li>Безкоштовні оновлення версії 1.x</li>
-            <li>14 днів на повернення коштів без пояснень</li>
+            <li>14 днів на повернення коштів</li>
           </ul>
         </div>
         <div class="price-cta">
@@ -345,9 +326,14 @@
             <span id="buyLabel">Купити EdgePad</span>
           </a>
           <a class="btn btn-ghost" href="#download">Спершу спробувати 7 днів</a>
-          <p class="price-note">Оплату приймає <a href="https://www.creem.io" rel="noopener">Creem</a>: він одразу надсилає чек і ключ на вашу пошту. Ключ вводиться в EdgePad на вкладці «Ліцензія».<br><a href="/terms.html">Умови</a> · <a href="/refund.html">Повернення коштів</a> · <a href="/privacy.html">Конфіденційність</a></p>
+          <p class="price-note">Оплата на захищеній сторінці <a href="https://www.creem.io" rel="noopener">Creem</a>. <a href="/terms.html">Умови</a>, <a href="/refund.html">повернення коштів</a>, <a href="/privacy.html">конфіденційність</a>.</p>
         </div>
       </div>
+      <ol class="steps buy-steps" aria-label="Що відбувається після покупки">
+        <li><span class="n">1</span><div><b>Оплатіть</b><p>Натисніть «Купити EdgePad» тут або в меню значка EdgePad у рядку меню.</p></div></li>
+        <li><span class="n">2</span><div><b>Отримайте ключ</b><p>Він прийде на пошту, яку ви вкажете під час оплати, разом із чеком.</p></div></li>
+        <li><span class="n">3</span><div><b>Активуйте</b><p>У налаштуваннях EdgePad відкрийте вкладку «Ліцензія», вставте ключ і натисніть «Активувати».</p></div></li>
+      </ol>
     </div>
   </section>
 
@@ -357,7 +343,7 @@
         <img class="dl-icon" src="/assets/icon-256.png" width="168" height="168" alt="Іконка EdgePad">
         <div>
           <h2 id="download-title">Завантажити EdgePad</h2>
-          <p class="dl-meta">Версія <span data-version>1.1</span> · <span data-size>2,3 МБ</span> · 7 днів безкоштовно · macOS 13 і новіші · Apple Silicon та Intel</p>
+          <p class="dl-meta">Версія <span data-version>1.6.1</span>, <span data-size>1,5 МБ</span>. Для macOS 13 і новіших на Apple Silicon та Intel.</p>
           <div class="cta-row">
             <a class="btn btn-primary" href="/download/">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>
@@ -380,21 +366,19 @@
 
   <section class="section" id="install" aria-labelledby="install-title" style="padding-top: 0">
     <div class="wrap">
-      <span class="eyebrow"><span class="edges" aria-hidden="true"><i></i><i></i><i></i></span>Встановлення</span>
-      <h2 id="install-title">Чотири кроки, один раз</h2>
+      <h2 id="install-title">Як встановити</h2>
       <ol class="install-list">
-        <li><b>Перетягніть у «Програми»</b><p>Відкрийте завантажений EdgePad.dmg і перетягніть EdgePad у папку «Програми». Якщо відкриєте EdgePad прямо з образу, він сам запропонує переміститися в «Програми» й вийме образ диска.</p></li>
+        <li><b>Перетягніть у «Програми»</b><p>Відкрийте завантажений EdgePad.dmg і перетягніть EdgePad у папку «Програми».</p></li>
         <li><b>Дозвольте перший запуск</b><p>macOS попередить, що не може перевірити розробника. Відкрийте «Системні параметри» → «Приватність і безпека» і в розділі «Безпека» дозвольте відкрити EdgePad.</p></li>
-        <li><b>Увімкніть «Універсальний доступ»</b><p>Коли EdgePad попросить, увімкніть його у списку «Універсального доступу». Без цього не працюють кути, перемотка й фіксація курсора.</p></li>
+        <li><b>Увімкніть «Універсальний доступ»</b><p>Коли EdgePad попросить, увімкніть його в цьому списку. Без цього не працюють кути й перемотка.</p></li>
         <li><b>Дозвольте керувати плеєрами</b><p>Під час першої перемотки Spotify чи Музики macOS спитає, чи може EdgePad ними керувати. Натисніть «Дозволити».</p></li>
       </ol>
-      <p class="note">EdgePad поки не нотаризований Apple, тому крок 2 потрібен під час першого запуску. Значок EdgePad зʼявиться в рядку меню, а вікно налаштувань відкриється саме.</p>
+      <p class="note">Після цього значок EdgePad зʼявиться в рядку меню, а налаштування відкриються самі. Крок 2 потрібен лише один раз: EdgePad поки не нотаризований Apple.</p>
     </div>
   </section>
 
   <section class="section" id="faq" aria-labelledby="faq-title" style="padding-top: 0">
     <div class="wrap">
-      <span class="eyebrow"><span class="edges" aria-hidden="true"><i></i><i></i><i></i></span>Питання</span>
       <h2 id="faq-title">Часті питання</h2>
       <div class="faq-list">
         <details>
@@ -402,32 +386,36 @@
           <p>Перші 7 днів безкоштовно, з усіма можливостями. Далі <span data-price>$2</span> один раз, без підписки<span data-sale> (знижка до 1 січня 2027 року, потім $3.99)</span>. Один ключ працює на трьох ваших Mac, а оновлення версії 1.x безкоштовні.</p>
         </details>
         <details>
-          <summary>Як активувати ключ?</summary>
-          <p>Ключ приходить на пошту одразу після оплати. Відкрийте налаштування EdgePad, перейдіть на вкладку «Ліцензія», вставте ключ і натисніть «Активувати». Щоб перенести ключ на інший Mac, натисніть там же «Звільнити ключ».</p>
+          <summary>Як купити й активувати ключ?</summary>
+          <p>Натисніть «Купити EdgePad» на цьому сайті або в меню значка EdgePad у рядку меню й оплатіть на сторінці Creem. Ключ прийде на пошту одразу після оплати. Відкрийте налаштування EdgePad, вкладку «Ліцензія», вставте ключ і натисніть «Активувати».</p>
         </details>
         <details>
-          <summary>Як оновити EdgePad?</summary>
-          <p>З версії 1.6 EdgePad оновлюється сам: раз на день перевіряє, чи вийшла нова версія, і пропонує її встановити. Перевірити вручну можна в меню EdgePad → «Перевірити оновлення…». Кожне оновлення підписане, тож EdgePad установлює лише справжні версії з цього сайту. Якщо у вас 1.5 чи старіша, один раз завантажте нову версію тут, відкрийте образ і перетягніть EdgePad у «Програми» на місце старого або просто відкрийте його з образу, і він переміститься сам. Ліцензія, пробний період і налаштування зберігаються. Після оновлення macOS вважає EdgePad новою програмою, тож увімкніть його ще раз у «Системних параметрах» → «Приватність і безпека» → «Універсальний доступ». Якщо перемикач уже ввімкнений, а кути не працюють, приберіть EdgePad зі списку кнопкою «−» і відкрийте його знову.</p>
+          <summary>Після покупки треба завантажувати іншу версію?</summary>
+          <p>Ні. Пробна і повна версія — це одна програма. Ключ просто знімає обмеження в 7 днів, налаштування лишаються.</p>
         </details>
         <details>
           <summary>Що буде, коли закінчиться пробний період?</summary>
           <p>Краї й кути трекпада перестануть керувати Mac, поки ви не введете ключ. Налаштування нікуди не зникнуть, а трекпад працюватиме як звичайно.</p>
         </details>
         <details>
+          <summary>Як перенести ключ на інший Mac?</summary>
+          <p>На старому Mac відкрийте вкладку «Ліцензія» й натисніть «Звільнити ключ». Потім введіть той самий ключ на новому Mac. Одночасно ключ працює на трьох Mac.</p>
+        </details>
+        <details>
           <summary>Чи можна повернути гроші?</summary>
-          <p>Так, протягом 14 днів після покупки й без пояснень. Напишіть нам або відповідайте на лист із чеком. Детальніше в <a href="/refund.html">політиці повернення</a>.</p>
+          <p>Так, протягом 14 днів після покупки й без пояснень. Напишіть на <a href="mailto:support@edgepad.app">support@edgepad.app</a> або відповідайте на лист із чеком. Детальніше в <a href="/refund.html">політиці повернення</a>.</p>
         </details>
         <details>
-          <summary>Чому macOS попереджає під час першого запуску?</summary>
-          <p>EdgePad ще не має підпису й нотаризації Apple, тому macOS не відкриває його одразу. Дозволити запуск треба один раз у «Системних параметрах» → «Приватність і безпека». Далі програма відкривається як звичайно.</p>
+          <summary>Чи заважатиме це прокрутці та жестам macOS?</summary>
+          <p>Ні. Жест починається, лише коли один палець торкається смуги біля краю й рухається вздовж нього. Прокрутка двома пальцями, системні жести, тапи й кліки працюють як завжди. Якщо край спрацьовує випадково, зменште його ширину аж до 3 %.</p>
         </details>
         <details>
-          <summary>Як перемотуються Spotify і Музика?</summary>
-          <p>Напряму: EdgePad сам змінює позицію треку, навіть коли програма у фоні, а індикатор показує назву, шкалу часу і на скільки секунд ви перемотали. Так само працюють QuickTime Player і VLC. Крок можна вибрати від 2 до 30 секунд.</p>
+          <summary>Чи працює з зовнішнім монітором?</summary>
+          <p>Так. Лівий край змінює яскравість того екрана, на якому курсор. Більшість моніторів EdgePad регулює так само, як їхні власні кнопки (через DDC/CI). Якщо монітор цього не підтримує або підключений через перехідник без DDC, EdgePad затемнює картинку програмно, і так само на Mac з Intel. Коли звук іде на монітор через HDMI чи DisplayPort, правий край змінює гучність його динаміків. <a href="/external-monitor-brightness-mac/">Докладніше про яскравість монітора на Mac</a>.</p>
         </details>
         <details>
-          <summary>А відео в браузері?</summary>
-          <p>Відео в Safari, Chrome та інших браузерах, а також в IINA і Apple TV перемотується клавішами <kbd>←</kbd> <kbd>→</kbd>, тож вікно з відео має бути активним. Якщо в цей час грає музика, перемотується вона.</p>
+          <summary>Які програми перемотуються?</summary>
+          <p>Spotify, Музика, QuickTime Player і VLC перемотуються напряму, навіть у фоні, а індикатор показує шкалу часу. Відео в Safari, Chrome, IINA та Apple TV перемотується клавішами <kbd>←</kbd> <kbd>→</kbd>, тож вікно з відео має бути активним. Якщо в цей час грає музика, перемотується вона. Крок перемотки від 2 до 30 секунд.</p>
         </details>
         <details>
           <summary>Як перемкнути трек?</summary>
@@ -435,24 +423,37 @@
         </details>
         <details>
           <summary>Як регулювати підсвітку клавіатури?</summary>
-          <p>На вкладці «Краї» виберіть для будь-якого краю дію «Підсвітка клавіатури» і ведіть уздовж нього пальцем. Це працює з вбудованою клавіатурою MacBook, у якої є підсвітка. Там само можна змінити швидкість. Інші способи й поради, чому підсвітка гасне сама, є в <a href="/keyboard-backlight-mac/">інструкції про підсвітку клавіатури</a>.</p>
+          <p>На вкладці «Краї» виберіть для будь-якого краю дію «Підсвітка клавіатури» і ведіть уздовж нього пальцем. Це працює з вбудованою клавіатурою MacBook, у якої є підсвітка. <a href="/keyboard-backlight-mac/">Інструкція про підсвітку клавіатури</a>.</p>
         </details>
         <details>
           <summary>Навіщо дозвіл «Універсальний доступ»?</summary>
-          <p>Щоб натискати за вас клавіші перемотки й медіаклавіші, а курсор тримати на місці під час жесту. Гучність і яскравість працюють і без нього.</p>
+          <p>Щоб перемикати треки, перемотувати відео клавішами й тримати курсор на місці під час жесту. Гучність і яскравість працюють і без нього.</p>
         </details>
         <details>
-          <summary>Чи заважатиме це прокрутці та жестам macOS?</summary>
-          <p>Ні. Жест починається, лише коли один палець торкається кольорової смуги й рухається вздовж краю. Прокрутка двома пальцями, системні жести, тапи й кліки працюють як завжди. Якщо смуга спрацьовує випадково, зменште її ширину аж до 3 %.</p>
+          <summary>Чому macOS попереджає під час першого запуску?</summary>
+          <p>EdgePad ще не має нотаризації Apple, тому macOS не відкриває його одразу. Дозволити запуск треба один раз у «Системних параметрах» → «Приватність і безпека». Далі програма відкривається як звичайно.</p>
         </details>
         <details>
-          <summary>Чи можна змінювати яскравість зовнішнього монітора?</summary>
-          <p>Так, з версії 1.4. Лівий край змінює яскравість того екрана, на якому курсор. Більшість моніторів EdgePad регулює так само, як їхні власні кнопки (через DDC/CI). Якщо монітор цього не підтримує або підключений через перехідник, що не пропускає DDC, EdgePad затемнює картинку програмно. Коли звук іде на монітор через HDMI чи DisplayPort, правий край змінює гучність його динаміків. На Mac з Intel зовнішні монітори затемнюються програмно. <a href="/external-monitor-brightness-mac/">Докладніше про яскравість монітора на Mac</a>.</p>
+          <summary>Як оновити EdgePad?</summary>
+          <p>EdgePad сам раз на день перевіряє оновлення й пропонує встановити нову версію. Перевірити вручну можна в меню значка EdgePad → «Перевірити оновлення…». Ключ і налаштування зберігаються. Якщо у вас версія 1.5 чи старіша, один раз завантажте нову з цього сайту й замініть стару в «Програмах», а потім знову увімкніть EdgePad у «Системних параметрах» → «Приватність і безпека» → «Універсальний доступ».</p>
         </details>
         <details>
           <summary>Які системні вимоги?</summary>
           <p>Mac із трекпадом і macOS 13 Ventura або новішою. Програма універсальна, для Mac з Apple Silicon та Intel.</p>
         </details>
+      </div>
+    </div>
+  </section>
+  <section class="section closing" aria-labelledby="closing-title">
+    <div class="wrap">
+      <h2 id="closing-title">Спробуйте 7 днів безкоштовно</h2>
+      <p class="section-lead">Без картки. Якщо сподобається, купіть ключ за <span data-price>$2</span> і вставте його в ту саму програму.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="/download/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>
+          Завантажити безкоштовно
+        </a>
+        <a class="btn btn-ghost" href="#buy"><span>Купити за <span data-price>$2</span></span></a>
       </div>
     </div>
   </section>
@@ -477,7 +478,7 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="/assets/price.js"></script>
-<script src="/assets/site.js?v=20261207c"></script>
+<script src="/assets/site.js?v=20261208a"></script>
 <!-- Cloudflare Web Analytics: page views without cookies --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "61bad66f031142b1a71217af0bf0dab3"}'></script>
 </body>
 </html>

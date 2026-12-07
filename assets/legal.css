@@ -1,24 +1,23 @@
-/* Terms, refunds and privacy: the same night palette as the main page, set for reading. */
+/* Terms, refunds and privacy: the main page's three colours (background, surface, accent), set for reading. */
 :root {
   color-scheme: dark;
-  --bg: #0B0A0F;
-  --bg-raise: #15131B;
-  --line: rgba(236, 235, 255, 0.09);
-  --line-strong: rgba(236, 235, 255, 0.18);
-  --fg: #EEEDF7;
-  --fg-dim: #A6A3BD;
-  --fg-faint: #6F6C88;
-  --g-all: linear-gradient(100deg, #FF8A3D 0%, #F0509A 38%, #8B5CF6 66%, #2F9BFF 100%);
-  --font-display: "Noto Serif Display", "Noto Serif", Georgia, serif;
-  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --bg: #000000;
+  --bg-raise: #161617;
+  --line: rgba(255, 255, 255, 0.09);
+  --line-strong: rgba(255, 255, 255, 0.15);
+  --fg: #F5F5F7;
+  --fg-dim: #A1A1A6;
+  --fg-faint: #6E6E73;
+  --accent-rgb: 228, 206, 168;
+  --accent: rgb(var(--accent-rgb));
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
-  background:
-    radial-gradient(60% 40% at 15% -10%, rgba(150, 120, 230, 0.18), transparent 70%),
-    var(--bg);
+  background: var(--bg);
   color: var(--fg);
   font: 400 1.02rem/1.65 var(--font-body);
 }
@@ -38,21 +37,21 @@ body {
 .back img { width: 32px; height: 32px; }
 h1 {
   margin: 44px 0 6px;
-  font: 400 clamp(2rem, 6vw, 3rem)/1.1 var(--font-display);
-  letter-spacing: -0.02em;
+  font: 600 clamp(2.1rem, 6vw, 3.1rem)/1.06 var(--font-display);
+  letter-spacing: -0.04em;
 }
 .updated { margin: 0 0 30px; color: var(--fg-faint); font-size: 0.92rem; }
 h2 {
   margin: 34px 0 8px;
-  font: 400 1.4rem/1.25 var(--font-display);
-  letter-spacing: -0.01em;
+  font: 600 1.35rem/1.25 var(--font-display);
+  letter-spacing: -0.025em;
 }
 p, li { color: var(--fg-dim); }
 p { margin: 10px 0; }
 ul { margin: 10px 0; padding-left: 22px; }
 li { margin: 6px 0; }
 b, strong { color: var(--fg); font-weight: 600; }
-a { color: #C9B8FF; }
+a { color: var(--accent); }
 .lead {
   padding: 18px 20px;
   border-radius: 24px;

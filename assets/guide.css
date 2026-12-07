@@ -4,17 +4,18 @@
 .guide .wrap { max-width: 800px; }
 
 .crumbs { margin: 0; font-size: 0.9rem; color: var(--fg-faint); }
-.crumbs a { color: var(--fg-dim); text-decoration: none; }
-.crumbs a:hover { color: var(--fg); }
+.guide .crumbs a { color: var(--fg-dim); text-decoration: none; }
+.guide .crumbs a:hover { color: var(--fg); }
 
 .guide h1 {
   margin: 16px 0 10px;
-  font: 400 clamp(2.2rem, 6.4vw, 3.7rem)/1.05 var(--font-display);
-  letter-spacing: -0.02em;
+  font: 600 clamp(2.3rem, 6.4vw, 3.8rem)/1.04 var(--font-display);
+  letter-spacing: -0.04em;
   text-wrap: balance;
 }
 .guide .updated { margin: 0 0 30px; color: var(--fg-faint); font-size: 0.9rem; }
 .guide h2 {
+  max-width: 24ch;
   margin: 60px 0 12px;
   font-size: clamp(1.7rem, 4vw, 2.3rem);
   line-height: 1.12;
@@ -40,10 +41,8 @@
 .answer .label {
   display: block;
   margin-bottom: 8px;
-  font-size: 12px;
+  font-size: 0.9rem;
   font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--fg-faint);
 }
 
@@ -56,6 +55,7 @@
 }
 .figure svg, .figure img { display: block; width: 100%; height: auto; }
 .figure img.hud { max-width: 420px; margin-inline: auto; border-radius: 18px; }
+.figure .accent { fill: var(--accent); }
 .figure figcaption { margin-top: 14px; font-size: 0.92rem; color: var(--fg-faint); text-align: center; }
 
 /* The gesture: a finger slides up the left strip and the monitor under the pointer lights up. */
@@ -89,7 +89,7 @@
 .way .meta { display: block; margin-top: 10px; font-size: 0.9rem; color: var(--fg-faint); }
 
 .guide .faq-list { margin-top: 22px; }
-.guide .faq-list details p { padding: 0 26px 24px; font-size: 1rem; }
+.guide .faq-list details p { padding: 0 40px 24px 0; font-size: 1rem; }
 
 .cta {
   margin-top: 64px;

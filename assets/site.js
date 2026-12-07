@@ -31,7 +31,7 @@
     selected: 'Selected. Press ⌘C to copy',
     fileCopied: 'File link copied',
     siteCopied: 'Site link copied',
-    shareText: 'Brightness, volume, scrubbing and tracks from the edges of your Mac trackpad',
+    shareText: 'Brightness, volume and scrubbing with one finger along the edge of your Mac trackpad',
     tabs: {
       zones: ['EdgePad settings window, Edges tab', 'The action, width and speed of each edge, and the scrub step.'],
       corners: ['EdgePad settings window, Corners tab', 'An action for each top corner and the corner size in millimeters.'],
@@ -53,7 +53,7 @@
     selected: 'Виділено. Натисніть ⌘C, щоб скопіювати',
     fileCopied: 'Посилання на файл скопійовано',
     siteCopied: 'Посилання на сайт скопійовано',
-    shareText: 'Яскравість, гучність, перемотка і треки з країв трекпада Mac',
+    shareText: 'Яскравість, гучність і перемотка одним пальцем по краю трекпада Mac',
     tabs: {
       zones: ['Вікно налаштувань EdgePad, вкладка «Краї»', 'Дія, ширина і швидкість кожного краю та крок перемотки.'],
       corners: ['Вікно налаштувань EdgePad, вкладка «Кути»', 'Дія для кожного верхнього кута та їхній розмір у міліметрах.'],
@@ -171,9 +171,9 @@
   const CORNER_MM = 16, TAP_MAX_MS = 350, TAP_MOVE_MM = 3, DOUBLE_GAP_MS = 400;
   const CORNER_X = CORNER_MM / MM.w, CORNER_Y = CORNER_MM / MM.h;
   const TRACKS = [
-    { title: T.tracks[0], dur: 245, sky: ['#17183F', '#4B2780', '#D2537C', '#FFB25B'], sun: '#FFB86B' },
-    { title: T.tracks[1], dur: 231, sky: ['#04051A', '#14205A', '#3A3F9E', '#7A6BFF'], sun: '#C9D4FF' },
-    { title: T.tracks[2], dur: 263, sky: ['#1A2C4F', '#3D6A9E', '#F2A07B', '#FFE3A3'], sun: '#FFF0B8' },
+    { title: T.tracks[0], dur: 245, sky: '#242424', sun: 'var(--accent)' },
+    { title: T.tracks[1], dur: 231, sky: '#1B1B1B', sun: '#E6E6E6' },
+    { title: T.tracks[2], dur: 263, sky: '#2C2C2C', sun: 'var(--accent)' },
   ];
   const S = { zw: 0.10, bright: 0.86, vol: 0.45, kb: 0.4, t: 84, track: 0, cx: 0.62, cy: 0.38 };
   /** Edges that change a level, and the key of that level in S. */
@@ -290,10 +290,7 @@
 
   function applyTrack() {
     const track = TRACKS[S.track];
-    clip.style.setProperty('--s1', track.sky[0]);
-    clip.style.setProperty('--s2', track.sky[1]);
-    clip.style.setProperty('--s3', track.sky[2]);
-    clip.style.setProperty('--s4', track.sky[3]);
+    clip.style.setProperty('--s2', track.sky);
     clip.style.setProperty('--sun', track.sun);
     $('nowTitle').textContent = track.title;
     $('tDur').textContent = fmt(track.dur);
