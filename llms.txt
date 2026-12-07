@@ -18,6 +18,7 @@
 ## Guides
 
 - [How to change external monitor brightness on a Mac](https://edgepad.app/en/external-monitor-brightness-mac/): why the brightness keys skip third-party monitors, DDC/CI, free menu bar apps, and the EdgePad gesture ([Ukrainian](https://edgepad.app/external-monitor-brightness-mac/))
+- [How to adjust the keyboard backlight on a MacBook with M1 or later](https://edgepad.app/en/keyboard-backlight-mac/): why Apple silicon MacBooks have no backlight keys, Control Center, System Settings, Karabiner-Elements, the EdgePad gesture, and why the backlight turns off by itself ([Ukrainian](https://edgepad.app/keyboard-backlight-mac/))
 
 ## Features
 

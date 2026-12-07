@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How to adjust the keyboard backlight on a MacBook with M1 or later · EdgePad</title>
+<meta name="description" content="Where the keyboard backlight keys went on MacBooks with M1, M2, M3 and M4, and how to change keyboard brightness now: Control Center, System Settings, Karabiner-Elements and a trackpad gesture in EdgePad.">
+<meta name="theme-color" content="#0A0A12">
+<link rel="canonical" href="https://edgepad.app/en/keyboard-backlight-mac/">
+<link rel="alternate" hreflang="uk" href="https://edgepad.app/keyboard-backlight-mac/">
+<link rel="alternate" hreflang="en" href="https://edgepad.app/en/keyboard-backlight-mac/">
+<link rel="alternate" hreflang="x-default" href="https://edgepad.app/en/keyboard-backlight-mac/">
+<link rel="icon" type="image/png" href="/assets/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:title" content="How to adjust the keyboard backlight on a MacBook with M1 or later">
+<meta property="og:description" content="Where the backlight keys went, and how to change it with a trackpad gesture.">
+<meta property="og:image" content="https://edgepad.app/assets/og-en-v2.jpg">
+<meta property="og:url" content="https://edgepad.app/en/keyboard-backlight-mac/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="EdgePad">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://edgepad.app/#org",
+      "name": "EdgePad",
+      "url": "https://edgepad.app/",
+      "logo": "https://edgepad.app/assets/icon-256.png",
+      "email": "support@edgepad.app",
+      "sameAs": ["https://www.instagram.com/_.alewex/"]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://edgepad.app/en/keyboard-backlight-mac/#article",
+      "headline": "How to adjust the keyboard backlight on a MacBook with M1 or later",
+      "description": "Where the keyboard backlight keys went on MacBooks with M1, M2, M3 and M4, and how to change keyboard brightness now: Control Center, System Settings, Karabiner-Elements and a trackpad gesture in EdgePad.",
+      "inLanguage": "en",
+      "url": "https://edgepad.app/en/keyboard-backlight-mac/",
+      "mainEntityOfPage": "https://edgepad.app/en/keyboard-backlight-mac/",
+      "image": "https://edgepad.app/assets/og-en-v2.jpg",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "author": {"@id": "https://edgepad.app/#org"},
+      "publisher": {"@id": "https://edgepad.app/#org"},
+      "about": {"@id": "https://edgepad.app/#app"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://edgepad.app/#app",
+      "name": "EdgePad",
+      "url": "https://edgepad.app/en/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "macOS 13 or later",
+      "offers": {"@type": "Offer", "price": "2.00", "priceCurrency": "USD", "priceValidUntil": "2026-12-31"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "EdgePad", "item": "https://edgepad.app/en/"},
+        {"@type": "ListItem", "position": 2, "name": "Keyboard backlight on a MacBook", "item": "https://edgepad.app/en/keyboard-backlight-mac/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where are the keyboard backlight keys on a MacBook with M1 or later?",
+          "acceptedAnswer": {"@type": "Answer", "text": "There are none. On MacBook Air and MacBook Pro models with Apple chips, F5 and F6 are Dictation and Do Not Disturb. Change the backlight in Control Center, in System Settings → Keyboard, or with a trackpad gesture in EdgePad."}
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my Mac keyboard backlight turn off by itself?",
+          "acceptedAnswer": {"@type": "Answer", "text": "macOS turns the backlight off after the Mac has been idle for a while, and dims it in bright light when automatic adjustment is on. Both settings are in System Settings → Keyboard."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can I change the keyboard backlight with a trackpad gesture?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes, with EdgePad 1.6 or later. Set any trackpad edge to Keyboard backlight and slide one finger along it. It needs no extra permissions."}
+        },
+        {
+          "@type": "Question",
+          "name": "How much does EdgePad cost?",
+          "acceptedAnswer": {"@type": "Answer", "text": "The first 7 days are free, then $2 once, no subscription (discounted until January 1, 2027, then $3.99). It needs a Mac with a trackpad and macOS 13 or later."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Display:wght@400;500&display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=20261207">
+<link rel="stylesheet" href="/assets/guide.css?v=20261207">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/en/" aria-label="EdgePad home page">
+      <img src="/assets/icon-256.png" alt="" width="34" height="34">
+      EdgePad
+    </a>
+    <div class="lang-switch" role="group" aria-label="Site language" style="margin-left: auto">
+      <a href="/keyboard-backlight-mac/" lang="uk" hreflang="uk" title="Українська">UA</a>
+      <a href="/en/keyboard-backlight-mac/" lang="en" hreflang="en" aria-current="page" title="English">EN</a>
+    </div>
+    <a class="btn btn-primary btn-small" href="/en/#download">Download</a>
+  </div>
+</header>
+
+<main class="guide">
+  <article class="wrap">
+    <p class="crumbs"><a href="/en/">EdgePad</a> / Keyboard backlight on a MacBook</p>
+    <h1>How to adjust the keyboard backlight on a MacBook with M1 or later</h1>
+    <p class="updated">Updated December 7, 2026</p>
+
+    <div class="answer">
+      <span class="label">In short</span>
+      <p>MacBooks with Apple chips (M1 and later) have no backlight keys: F5 and F6 now start Dictation and Do Not Disturb. You can change the backlight in Control Center or in System Settings → Keyboard, and the free Karabiner-Elements can put it back on F5 and F6. With <b>EdgePad</b> you just slide a finger along an edge of the trackpad: one way for brighter, the other for dimmer.</p>
+    </div>
+
+    <figure class="figure">
+      <svg viewBox="0 0 640 300" role="img" aria-label="A finger slides right along the top edge of the trackpad and the key backlight gets brighter">
+        <rect x="40" y="18" width="560" height="266" rx="22" fill="#23202D"/>
+        <rect class="kb-well" x="66" y="36" width="508" height="128" rx="8" fill="#8EE3AB"/>
+        <g fill="#121118"><rect x="70" y="40" width="34.8" height="20.8" rx="4"/><rect x="108.8" y="40" width="34.8" height="20.8" rx="4"/><rect x="147.5" y="40" width="34.8" height="20.8" rx="4"/><rect x="186.3" y="40" width="34.8" height="20.8" rx="4"/><rect x="225.1" y="40" width="34.8" height="20.8" rx="4"/><rect x="263.8" y="40" width="34.8" height="20.8" rx="4"/><rect x="302.6" y="40" width="34.8" height="20.8" rx="4"/><rect x="341.4" y="40" width="34.8" height="20.8" rx="4"/><rect x="380.2" y="40" width="34.8" height="20.8" rx="4"/><rect x="418.9" y="40" width="34.8" height="20.8" rx="4"/><rect x="457.7" y="40" width="34.8" height="20.8" rx="4"/><rect x="496.5" y="40" width="34.8" height="20.8" rx="4"/><rect x="535.2" y="40" width="34.8" height="20.8" rx="4"/><rect x="70" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="108.8" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="147.5" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="186.3" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="225.1" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="263.8" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="302.6" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="341.4" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="380.2" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="418.9" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="457.7" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="496.5" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="535.2" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="70" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="108.8" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="147.5" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="186.3" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="225.1" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="263.8" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="302.6" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="341.4" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="380.2" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="418.9" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="457.7" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="496.5" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="535.2" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="70" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="108.8" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="147.5" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="186.3" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="225.1" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="263.8" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="302.6" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="341.4" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="380.2" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="418.9" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="457.7" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="496.5" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="535.2" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="70" y="139.2" width="33" height="20.8" rx="4"/><rect x="107" y="139.2" width="33" height="20.8" rx="4"/><rect x="143.9" y="139.2" width="33" height="20.8" rx="4"/><rect x="180.9" y="139.2" width="42.8" height="20.8" rx="4"/><rect x="227.7" y="139.2" width="184.6" height="20.8" rx="4"/><rect x="416.3" y="139.2" width="42.8" height="20.8" rx="4"/><rect x="463.1" y="139.2" width="33" height="20.8" rx="4"/><rect x="500.1" y="139.2" width="33" height="20.8" rx="4"/><rect x="537" y="139.2" width="33" height="20.8" rx="4"/></g>
+        <g class="kb-legend" fill="#E9FBEF"><rect x="82.4" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="121.2" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="159.9" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="198.7" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="237.5" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="276.2" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="315" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="353.8" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="392.5" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="431.3" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="470.1" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="508.8" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="547.6" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="82.4" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="121.2" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="159.9" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="198.7" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="237.5" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="276.2" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="315" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="353.8" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="392.5" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="431.3" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="470.1" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="508.8" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="547.6" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="82.4" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="121.2" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="159.9" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="198.7" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="237.5" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="276.2" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="315" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="353.8" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="392.5" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="431.3" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="470.1" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="508.8" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="547.6" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="82.4" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="121.2" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="159.9" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="198.7" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="237.5" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="276.2" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="315" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="353.8" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="392.5" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="431.3" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="470.1" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="508.8" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="547.6" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="81.5" y="145.9" width="10" height="6.2" rx="1.5"/><rect x="118.4" y="145.9" width="10" height="6.2" rx="1.5"/><rect x="155.4" y="145.9" width="10" height="6.2" rx="1.5"/><rect x="197.3" y="145.9" width="10" height="6.2" rx="1.5"/><rect x="432.7" y="145.9" width="10" height="6.2" rx="1.5"/><rect x="474.6" y="145.9" width="10" height="6.2" rx="1.5"/><rect x="511.6" y="145.9" width="10" height="6.2" rx="1.5"/><rect x="548.5" y="145.9" width="10" height="6.2" rx="1.5"/></g>
+        <rect x="200" y="178" width="240" height="96" rx="12" fill="#15131B" stroke="rgba(238,234,255,.15)"/>
+        <rect x="214" y="186" width="212" height="10" rx="5" fill="#8EE3AB"/>
+        <circle class="kb-finger" cx="228" cy="191" r="13" fill="#FFFFFF" opacity=".92"/>
+        <path d="M300 226 h40 M332 218 l8 8 l-8 8" fill="none" stroke="#A9A5B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <figcaption>A finger slides right along the top edge of the trackpad, and the keys light up brighter.</figcaption>
+    </figure>
+
+    <h2>Where the backlight keys went</h2>
+    <p>On older Intel MacBooks, F5 and F6 changed the keyboard backlight, and on Touch Bar models there was a slider on the Touch Bar. Starting with the MacBook Air and MacBook Pro with the M1 chip, Apple gave F5 and F6 to Dictation and Do Not Disturb and left no backlight keys at all. The same goes for every newer model.</p>
+    <p>The backlight itself is still there, and macOS adjusts it to the room light on its own. Changing it by hand now takes a trip to a menu or to Settings, which is why so many people search for where the keys went.</p>
+
+    <h2>Four ways to change the backlight</h2>
+    <div class="ways">
+      <section class="way">
+        <h3>1. Control Center</h3>
+        <p>Click Control Center in the menu bar and drag the Keyboard Brightness slider. To keep it one click away, turn on Show in Menu Bar for it in System Settings → Control Center. It still takes a couple of clicks for every change.</p>
+      </section>
+      <section class="way">
+        <h3>2. System Settings → Keyboard</h3>
+        <p>Here you’ll find a keyboard brightness slider and two switches: automatic adjustment in low light, and turning the backlight off after a chosen time of inactivity. Good for setting it up once, not for everyday changes.</p>
+      </section>
+      <section class="way">
+        <h3>3. Karabiner-Elements</h3>
+        <p>A free, open-source key remapper. On its Function Keys tab, set F5 to <code>illumination_decrement</code> and F6 to <code>illumination_increment</code>, and the keys control the backlight again. The cost: you lose Dictation and Do Not Disturb on those keys, and Karabiner needs a system extension and input monitoring access.</p>
+      </section>
+      <section class="way is-ours">
+        <h3>4. A trackpad gesture with EdgePad</h3>
+        <p>Since version 1.6, EdgePad can turn any edge of the trackpad into a keyboard backlight slider. Slide a finger and the backlight changes smoothly, with its level shown on screen. It needs no permissions, and the other edges keep handling screen brightness and volume.</p>
+        <span class="meta">7 days free, then <span data-price>$2</span> once · macOS 13 or later</span>
+      </section>
+    </div>
+
+    <h2>How to set up EdgePad</h2>
+    <ol>
+      <li><a href="/en/download/">Download EdgePad</a>, open the disk image and launch the app. It offers to move itself into Applications.</li>
+      <li>EdgePad isn’t notarized by Apple yet, so on the first launch macOS asks you to allow it once in <b>System Settings → Privacy &amp; Security</b>.</li>
+      <li>Open EdgePad’s settings (menu bar icon → Settings…) and on the <b>Edges</b> tab set the top edge to <b>Keyboard backlight</b>. Any other edge works too.</li>
+      <li>Slide one finger along the top edge of the trackpad: right for brighter, left for dimmer. An indicator with the backlight level appears at the bottom of the screen.</li>
+    </ol>
+    <figure class="figure">
+      <img class="hud" src="/assets/en/hud-keyboard.png" width="680" height="148" alt="The EdgePad indicator showing the keyboard backlight at 75%" loading="lazy">
+      <figcaption>This is what the EdgePad indicator looks like during the gesture.</figcaption>
+    </figure>
+
+    <h2>Why the backlight turns off by itself</h2>
+    <p>If the backlight goes dark even though you turned it on, it’s almost always a macOS setting, not a fault:</p>
+    <ul>
+      <li><b>Inactivity.</b> macOS turns the backlight off when you haven’t touched the keyboard or trackpad for a while. You can lengthen the delay or switch it off in System Settings → Keyboard.</li>
+      <li><b>Bright light.</b> With automatic adjustment on, macOS dims or turns off the backlight in daylight. Turn automatic adjustment off in the same place if you’d rather control it yourself.</li>
+    </ul>
+
+    <h2>Frequently asked questions</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Which Macs does EdgePad support?</summary>
+        <p>Any MacBook Air or MacBook Pro with a backlit keyboard and macOS 13 or later, with an Apple chip or Intel.</p>
+      </details>
+      <details>
+        <summary>What if I use an external keyboard?</summary>
+        <p>Apple’s Magic Keyboard has no backlight. EdgePad changes the backlight of the MacBook’s built-in keyboard. If there’s no backlit keyboard, the indicator says so.</p>
+      </details>
+      <details>
+        <summary>Does EdgePad need permissions for the backlight?</summary>
+        <p>No. For the backlight, brightness and volume, allowing the first launch once is enough. Accessibility is only needed for corners, scrubbing and the pointer lock.</p>
+      </details>
+      <details>
+        <summary>How much does EdgePad cost?</summary>
+        <p>The first 7 days are free, with every feature. After that it’s <span data-price>$2</span> once, no subscription<span data-sale> (discounted until January 1, 2027, then $3.99)</span>. It needs a Mac with a trackpad and macOS 13 or later.</p>
+      </details>
+    </div>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <h2 id="cta-title">Try EdgePad free for 7 days</h2>
+      <p>Keyboard backlight, brightness, volume and scrubbing from the edges of your trackpad, and tracks from its top corners.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="/en/download/">Download EdgePad</a>
+        <a class="btn btn-ghost" href="/en/">What else EdgePad does</a>
+      </div>
+      <p class="note">Then <span data-price>$2</span> once<span data-sale>, discounted from $3.99 until January 1</span> · Mac with a trackpad, macOS 13 or later</p>
+    </section>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="/en/"><img src="/assets/icon-256.png" alt="" width="34" height="34">EdgePad</a>
+    <nav class="foot-links" aria-label="Documents">
+      <a href="/terms.html#en">Terms</a>
+      <a href="/refund.html#en">Refunds</a>
+      <a href="/privacy.html#en">Privacy</a>
+      <a href="/en/external-monitor-brightness-mac/">Monitor brightness on a Mac</a>
+      <a href="https://www.instagram.com/_.alewex/" rel="noopener">Instagram</a>
+      <a href="mailto:support@edgepad.app">Email</a>
+    </nav>
+    <p>© 2026 EdgePad. Mac, MacBook and macOS are trademarks of Apple Inc.</p>
+  </div>
+</footer>
+
+<script>
+  // The language choice is remembered the same way as on the home page.
+  document.querySelectorAll('.lang-switch a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      try { localStorage.setItem('edgepad.lang', a.lang === 'en' ? 'en' : 'uk'); } catch (e) {}
+    });
+  });
+</script>
+<script src="/assets/price.js"></script>
+<!-- Cloudflare Web Analytics: page views without cookies --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "61bad66f031142b1a71217af0bf0dab3"}'></script>
+</body>
+</html>

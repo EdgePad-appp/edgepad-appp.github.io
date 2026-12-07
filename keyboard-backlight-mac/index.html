@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Як регулювати підсвітку клавіатури на MacBook з M1 і новіших · EdgePad</title>
+<meta name="description" content="Куди зникли клавіші підсвітки на MacBook з M1, M2, M3 і M4 і як тепер змінювати яскравість підсвітки клавіатури: Пункт керування, Системні параметри, Karabiner-Elements і жест на трекпаді в EdgePad.">
+<meta name="theme-color" content="#0A0A12">
+<link rel="canonical" href="https://edgepad.app/keyboard-backlight-mac/">
+<link rel="alternate" hreflang="uk" href="https://edgepad.app/keyboard-backlight-mac/">
+<link rel="alternate" hreflang="en" href="https://edgepad.app/en/keyboard-backlight-mac/">
+<link rel="alternate" hreflang="x-default" href="https://edgepad.app/en/keyboard-backlight-mac/">
+<link rel="icon" type="image/png" href="/assets/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Як регулювати підсвітку клавіатури на MacBook з M1 і новіших">
+<meta property="og:description" content="Куди зникли клавіші підсвітки і як змінювати її жестом на трекпаді.">
+<meta property="og:image" content="https://edgepad.app/assets/og-v2.jpg">
+<meta property="og:url" content="https://edgepad.app/keyboard-backlight-mac/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="EdgePad">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://edgepad.app/#org",
+      "name": "EdgePad",
+      "url": "https://edgepad.app/",
+      "logo": "https://edgepad.app/assets/icon-256.png",
+      "email": "support@edgepad.app",
+      "sameAs": ["https://www.instagram.com/_.alewex/"]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://edgepad.app/keyboard-backlight-mac/#article",
+      "headline": "Як регулювати підсвітку клавіатури на MacBook з M1 і новіших",
+      "description": "Куди зникли клавіші підсвітки на MacBook з M1, M2, M3 і M4 і як тепер змінювати яскравість підсвітки клавіатури: Пункт керування, Системні параметри, Karabiner-Elements і жест на трекпаді в EdgePad.",
+      "inLanguage": "uk",
+      "url": "https://edgepad.app/keyboard-backlight-mac/",
+      "mainEntityOfPage": "https://edgepad.app/keyboard-backlight-mac/",
+      "image": "https://edgepad.app/assets/og-v2.jpg",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "author": {"@id": "https://edgepad.app/#org"},
+      "publisher": {"@id": "https://edgepad.app/#org"},
+      "about": {"@id": "https://edgepad.app/#app"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://edgepad.app/#app",
+      "name": "EdgePad",
+      "url": "https://edgepad.app/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "macOS 13 or later",
+      "offers": {"@type": "Offer", "price": "2.00", "priceCurrency": "USD", "priceValidUntil": "2026-12-31"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "EdgePad", "item": "https://edgepad.app/"},
+        {"@type": "ListItem", "position": 2, "name": "Підсвітка клавіатури на MacBook", "item": "https://edgepad.app/keyboard-backlight-mac/"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Де клавіші підсвітки клавіатури на MacBook з M1 і новіших?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Їх немає. На MacBook Air і MacBook Pro з чипами Apple клавіші F5 і F6 відповідають за диктування й режим «Не турбувати». Підсвітку змінюють у Пункті керування, у Системних параметрах → Клавіатура або жестом на трекпаді в EdgePad."}
+        },
+        {
+          "@type": "Question",
+          "name": "Чому підсвітка клавіатури на Mac вимикається сама?",
+          "acceptedAnswer": {"@type": "Answer", "text": "macOS вимикає підсвітку, коли ви якийсь час не користуєтеся Mac, і приглушує її за яскравого світла, якщо ввімкнене автоматичне регулювання. Обидва налаштування є в Системних параметрах → Клавіатура."}
+        },
+        {
+          "@type": "Question",
+          "name": "Чи можна змінювати підсвітку клавіатури жестом на трекпаді?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Так, з EdgePad 1.6. Призначте будь-якому краю трекпада дію «Підсвітка клавіатури» і ведіть уздовж нього одним пальцем. Окремих дозволів для цього не потрібно."}
+        },
+        {
+          "@type": "Question",
+          "name": "Скільки коштує EdgePad?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Перші 7 днів безкоштовно, далі $2 один раз, без підписки (знижка до 1 січня 2027 року, потім $3.99). Потрібен Mac із трекпадом і macOS 13 або новішою."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Display:wght@400;500&display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=20261207">
+<link rel="stylesheet" href="/assets/guide.css?v=20261207">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="EdgePad, головна сторінка">
+      <img src="/assets/icon-256.png" alt="" width="34" height="34">
+      EdgePad
+    </a>
+    <div class="lang-switch" role="group" aria-label="Мова сайту" style="margin-left: auto">
+      <a href="/keyboard-backlight-mac/" lang="uk" hreflang="uk" aria-current="page" title="Українська">UA</a>
+      <a href="/en/keyboard-backlight-mac/" lang="en" hreflang="en" title="English">EN</a>
+    </div>
+    <a class="btn btn-primary btn-small" href="/#download">Завантажити</a>
+  </div>
+</header>
+
+<main class="guide">
+  <article class="wrap">
+    <p class="crumbs"><a href="/">EdgePad</a> / Підсвітка клавіатури на MacBook</p>
+    <h1>Як регулювати підсвітку клавіатури на MacBook з M1 і новіших</h1>
+    <p class="updated">Оновлено 7 грудня 2026 року</p>
+
+    <div class="answer">
+      <span class="label">Коротко</span>
+      <p>На MacBook із чипами Apple (M1 і новіших) немає клавіш підсвітки: F5 і F6 тепер вмикають диктування й режим «Не турбувати». Підсвітку змінюють у Пункті керування або в «Системних параметрах» → «Клавіатура», а безкоштовний Karabiner-Elements може повернути її на F5 і F6. В <b>EdgePad</b> достатньо провести пальцем уздовж краю трекпада: в один бік яскравіше, в інший темніше.</p>
+    </div>
+
+    <figure class="figure">
+      <svg viewBox="0 0 640 300" role="img" aria-label="Палець рухається вправо верхнім краєм трекпада, і підсвітка клавіш стає яскравішою">
+        <rect x="40" y="18" width="560" height="266" rx="22" fill="#23202D"/>
+        <rect class="kb-well" x="66" y="36" width="508" height="128" rx="8" fill="#8EE3AB"/>
+        <g fill="#121118"><rect x="70" y="40" width="34.8" height="20.8" rx="4"/><rect x="108.8" y="40" width="34.8" height="20.8" rx="4"/><rect x="147.5" y="40" width="34.8" height="20.8" rx="4"/><rect x="186.3" y="40" width="34.8" height="20.8" rx="4"/><rect x="225.1" y="40" width="34.8" height="20.8" rx="4"/><rect x="263.8" y="40" width="34.8" height="20.8" rx="4"/><rect x="302.6" y="40" width="34.8" height="20.8" rx="4"/><rect x="341.4" y="40" width="34.8" height="20.8" rx="4"/><rect x="380.2" y="40" width="34.8" height="20.8" rx="4"/><rect x="418.9" y="40" width="34.8" height="20.8" rx="4"/><rect x="457.7" y="40" width="34.8" height="20.8" rx="4"/><rect x="496.5" y="40" width="34.8" height="20.8" rx="4"/><rect x="535.2" y="40" width="34.8" height="20.8" rx="4"/><rect x="70" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="108.8" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="147.5" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="186.3" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="225.1" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="263.8" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="302.6" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="341.4" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="380.2" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="418.9" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="457.7" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="496.5" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="535.2" y="64.8" width="34.8" height="20.8" rx="4"/><rect x="70" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="108.8" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="147.5" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="186.3" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="225.1" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="263.8" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="302.6" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="341.4" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="380.2" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="418.9" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="457.7" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="496.5" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="535.2" y="89.6" width="34.8" height="20.8" rx="4"/><rect x="70" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="108.8" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="147.5" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="186.3" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="225.1" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="263.8" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="302.6" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="341.4" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="380.2" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="418.9" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="457.7" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="496.5" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="535.2" y="114.4" width="34.8" height="20.8" rx="4"/><rect x="70" y="139.2" width="33" height="20.8" rx="4"/><rect x="107" y="139.2" width="33" height="20.8" rx="4"/><rect x="143.9" y="139.2" width="33" height="20.8" rx="4"/><rect x="180.9" y="139.2" width="42.8" height="20.8" rx="4"/><rect x="227.7" y="139.2" width="184.6" height="20.8" rx="4"/><rect x="416.3" y="139.2" width="42.8" height="20.8" rx="4"/><rect x="463.1" y="139.2" width="33" height="20.8" rx="4"/><rect x="500.1" y="139.2" width="33" height="20.8" rx="4"/><rect x="537" y="139.2" width="33" height="20.8" rx="4"/></g>
+        <g class="kb-legend" fill="#E9FBEF"><rect x="82.4" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="121.2" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="159.9" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="198.7" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="237.5" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="276.2" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="315" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="353.8" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="392.5" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="431.3" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="470.1" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="508.8" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="547.6" y="46.7" width="10" height="6.2" rx="1.5"/><rect x="82.4" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="121.2" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="159.9" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="198.7" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="237.5" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="276.2" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="315" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="353.8" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="392.5" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="431.3" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="470.1" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="508.8" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="547.6" y="71.5" width="10" height="6.2" rx="1.5"/><rect x="82.4" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="121.2" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="159.9" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="198.7" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="237.5" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="276.2" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="315" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="353.8" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="392.5" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="431.3" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="470.1" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="508.8" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="547.6" y="96.3" width="10" height="6.2" rx="1.5"/><rect x="82.4" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="121.2" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="159.9" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="198.7" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="237.5" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="276.2" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="315" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="353.8" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="392.5" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="431.3" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="470.1" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="508.8" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="547.6" y="121.1" width="10" height="6.2" rx="1.5"/><rect x="81.5" y="145.9" width="10" height="6.2" rx="1.5"/><rect x="118.4" y="145.9" width="10" height="6.2" rx="1.5"/><rect x="155.4" y="145.9" width="10" height="6.2" rx="1.5"/><rect x="197.3" y="145.9" width="10" height="6.2" rx="1.5"/><rect x="432.7" y="145.9" width="10" height="6.2" rx="1.5"/><rect x="474.6" y="145.9" width="10" height="6.2" rx="1.5"/><rect x="511.6" y="145.9" width="10" height="6.2" rx="1.5"/><rect x="548.5" y="145.9" width="10" height="6.2" rx="1.5"/></g>
+        <rect x="200" y="178" width="240" height="96" rx="12" fill="#15131B" stroke="rgba(238,234,255,.15)"/>
+        <rect x="214" y="186" width="212" height="10" rx="5" fill="#8EE3AB"/>
+        <circle class="kb-finger" cx="228" cy="191" r="13" fill="#FFFFFF" opacity=".92"/>
+        <path d="M300 226 h40 M332 218 l8 8 l-8 8" fill="none" stroke="#A9A5B8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <figcaption>Палець вправо верхнім краєм трекпада, і підсвітка клавіш стає яскравішою.</figcaption>
+    </figure>
+
+    <h2>Куди зникли клавіші підсвітки</h2>
+    <p>На старих MacBook з процесорами Intel підсвітку змінювали клавіші F5 і F6, а на моделях із Touch Bar повзунок на ній. Починаючи з MacBook Air і MacBook Pro з чипом M1, Apple віддала F5 і F6 диктуванню й режиму «Не турбувати», а окремих клавіш підсвітки не лишила. Так само й на всіх новіших моделях.</p>
+    <p>Сама підсвітка нікуди не ділася: macOS змінює її автоматично за освітленням. Вручну тепер доводиться відкривати меню або налаштування, і саме тому люди шукають, куди поділися клавіші.</p>
+
+    <h2>Чотири способи змінювати підсвітку</h2>
+    <div class="ways">
+      <section class="way">
+        <h3>1. Пункт керування</h3>
+        <p>Натисніть значок Пункту керування в рядку меню й потягніть повзунок «Яскравість клавіатури». Щоб він був завжди під рукою, у «Системних параметрах» → «Пункт керування» увімкніть для нього показ у рядку меню. Це два кліки на кожну зміну.</p>
+      </section>
+      <section class="way">
+        <h3>2. Системні параметри → Клавіатура</h3>
+        <p>Там є повзунок яскравості клавіатури, а також два перемикачі: автоматичне регулювання за слабкого освітлення й вимкнення підсвітки після бездіяльності з вибором часу. Зручно налаштувати один раз, але не для щоденних змін.</p>
+      </section>
+      <section class="way">
+        <h3>3. Karabiner-Elements</h3>
+        <p>Безкоштовна програма з відкритим кодом, яка перепризначає клавіші. На вкладці «Function Keys» поставте для F5 <code>illumination_decrement</code>, а для F6 <code>illumination_increment</code>, і клавіші знову керуватимуть підсвіткою. Ціна: ви втрачаєте диктування й «Не турбувати» на цих клавішах, а Karabiner просить системне розширення й доступ до введення.</p>
+      </section>
+      <section class="way is-ours">
+        <h3>4. Жест на трекпаді з EdgePad</h3>
+        <p>З версії 1.6 EdgePad перетворює будь-який край трекпада на повзунок підсвітки клавіатури. Ведете пальцем, і підсвітка плавно змінюється, а на екрані видно її рівень. Дозволів для цього не потрібно, а решта країв і далі змінює яскравість екрана й гучність.</p>
+        <span class="meta">7 днів безкоштовно, далі <span data-price>$2</span> один раз · macOS 13 і новіші</span>
+      </section>
+    </div>
+
+    <h2>Як налаштувати EdgePad</h2>
+    <ol>
+      <li><a href="/download/">Завантажте EdgePad</a>, відкрийте образ диска і запустіть програму. Вона сама запропонує переміститися в «Програми».</li>
+      <li>EdgePad ще не нотаризований Apple, тому під час першого запуску macOS попросить дозволити його один раз у <b>Системні параметри → Приватність і безпека</b>.</li>
+      <li>Відкрийте налаштування EdgePad (значок у рядку меню → «Налаштування…») і на вкладці <b>«Краї»</b> оберіть для верхнього краю дію <b>«Підсвітка клавіатури»</b>. Можна й для будь-якого іншого.</li>
+      <li>Проведіть одним пальцем уздовж верхнього краю трекпада: вправо яскравіше, вліво темніше. Унизу екрана з'явиться індикатор із рівнем підсвітки.</li>
+    </ol>
+    <figure class="figure">
+      <img class="hud" src="/assets/hud-keyboard.png" width="680" height="148" alt="Індикатор EdgePad: підсвітка клавіатури 75 %" loading="lazy">
+      <figcaption>Так виглядає індикатор EdgePad під час жесту.</figcaption>
+    </figure>
+
+    <h2>Чому підсвітка вимикається сама</h2>
+    <p>Якщо підсвітка гасне, хоча ви її ввімкнули, це майже завжди налаштування macOS, а не поломка:</p>
+    <ul>
+      <li><b>Бездіяльність.</b> macOS гасить підсвітку, коли ви якийсь час не торкаєтеся клавіатури й трекпада. Час можна збільшити або вимкнути це в «Системних параметрах» → «Клавіатура».</li>
+      <li><b>Яскраве світло.</b> Коли ввімкнене автоматичне регулювання, при денному світлі macOS приглушує або вимикає підсвітку. Вимкніть автоматичне регулювання там само, якщо хочете керувати нею тільки самі.</li>
+    </ul>
+
+    <h2>Часті питання</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Які Mac підтримує EdgePad?</summary>
+        <p>Будь-який MacBook Air чи MacBook Pro з підсвіченою клавіатурою та macOS 13 або новішою, з чипом Apple чи Intel.</p>
+      </details>
+      <details>
+        <summary>А якщо я працюю із зовнішньою клавіатурою?</summary>
+        <p>Magic Keyboard від Apple підсвітки не має. EdgePad змінює підсвітку вбудованої клавіатури MacBook. Якщо підсвіченої клавіатури немає, індикатор так і скаже.</p>
+      </details>
+      <details>
+        <summary>Чи потрібні EdgePad дозволи для підсвітки?</summary>
+        <p>Ні. Для підсвітки, яскравості й гучності достатньо один раз дозволити перший запуск. «Універсальний доступ» потрібен лише для кутів, перемотки й фіксації курсора.</p>
+      </details>
+      <details>
+        <summary>Скільки коштує EdgePad?</summary>
+        <p>Перші 7 днів безкоштовно, з усіма можливостями. Далі <span data-price>$2</span> один раз, без підписки<span data-sale> (знижка до 1 січня 2027 року, потім $3.99)</span>. Потрібен Mac із трекпадом і macOS 13 або новішою.</p>
+      </details>
+    </div>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <h2 id="cta-title">Спробуйте EdgePad 7 днів безкоштовно</h2>
+      <p>Підсвітка клавіатури, яскравість, гучність і перемотка з країв трекпада, а треки з його верхніх кутів.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="/download/">Завантажити EdgePad</a>
+        <a class="btn btn-ghost" href="/">Що ще вміє EdgePad</a>
+      </div>
+      <p class="note">Далі <span data-price>$2</span> один раз<span data-sale>, до 1 січня зі знижкою замість $3.99</span> · Mac із трекпадом, macOS 13 і новіші</p>
+    </section>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon-256.png" alt="" width="34" height="34">EdgePad</a>
+    <nav class="foot-links" aria-label="Документи">
+      <a href="/terms.html">Умови</a>
+      <a href="/refund.html">Повернення коштів</a>
+      <a href="/privacy.html">Конфіденційність</a>
+      <a href="/external-monitor-brightness-mac/">Яскравість монітора на Mac</a>
+      <a href="https://www.instagram.com/_.alewex/" rel="noopener">Instagram</a>
+      <a href="mailto:support@edgepad.app">Пошта</a>
+    </nav>
+    <p>© 2026 EdgePad. Mac, MacBook і macOS є торговельними марками Apple Inc.</p>
+  </div>
+</footer>
+
+<script>
+  // Вибір мови запам'ятовується так само, як на головній.
+  document.querySelectorAll('.lang-switch a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      try { localStorage.setItem('edgepad.lang', a.lang === 'en' ? 'en' : 'uk'); } catch (e) {}
+    });
+  });
+</script>
+<script src="/assets/price.js"></script>
+<!-- Cloudflare Web Analytics: page views without cookies --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "61bad66f031142b1a71217af0bf0dab3"}'></script>
+</body>
+</html>

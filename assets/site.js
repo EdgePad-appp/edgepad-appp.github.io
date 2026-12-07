@@ -6,6 +6,8 @@
   // Номер версії й дата також є в структурованих даних (softwareVersion, dateModified)
   // у index.html та en/index.html, у llms.txt і в lastmod у sitemap.xml.
   // Для автооновлення в самій програмі ../publish-update.sh пише update.json і updates/.
+  // Кнопки «Завантажити» ведуть на /download/ (/en/download/): та сторінка запускає завантаження
+  // файлу, а Cloudflare Web Analytics рахує її перегляди, тобто кількість завантажень.
   const RELEASE = {
     version: '1.6.1',
     sizeMB: 1.5,
@@ -86,7 +88,6 @@
   const siteURL = location.href.split('#')[0];
   document.querySelectorAll('[data-version]').forEach((el) => { el.textContent = RELEASE.version; });
   document.querySelectorAll('[data-size]').forEach((el) => { el.textContent = T.size; });
-  document.querySelectorAll('.js-download').forEach((a) => { a.href = RELEASE.file; });
   const buyButton = $('buyButton');
   if (STORE.checkout) {
     buyButton.href = STORE.checkout;

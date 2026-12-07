@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Downloading EdgePad</title>
+<meta name="description" content="EdgePad is downloading. How to install it in four steps.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A0A12">
+<link rel="icon" type="image/png" href="/assets/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<noscript><meta http-equiv="refresh" content="0;url=/EdgePad.dmg"></noscript>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Display:wght@400;500&display=swap">
+<link rel="stylesheet" href="/assets/site.css?v=20261207">
+<link rel="stylesheet" href="/assets/guide.css?v=20261207">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/en/" aria-label="EdgePad home page">
+      <img src="/assets/icon-256.png" alt="" width="34" height="34">
+      EdgePad
+    </a>
+    <a class="btn btn-primary btn-small" href="/en/#buy" style="margin-left: auto">Buy</a>
+  </div>
+</header>
+
+<main class="guide">
+  <article class="wrap">
+    <p class="crumbs"><a href="/en/">EdgePad</a> / Download</p>
+    <h1>Your download has started</h1>
+    <p class="lead">EdgePad.dmg is on its way. If nothing happens, <a href="/EdgePad.dmg">download it manually</a>.</p>
+
+    <h2>How to install</h2>
+    <ol class="install-list">
+      <li><b>Drag it to Applications</b><p>Open the downloaded EdgePad.dmg and drag EdgePad into the Applications folder. If you open EdgePad straight from the disk image, it offers to move itself to Applications and ejects the disk image for you.</p></li>
+      <li><b>Allow the first launch</b><p>macOS will warn that it can’t verify the developer. Open System Settings → Privacy &amp; Security and, under Security, allow EdgePad to open.</p></li>
+      <li><b>Turn on Accessibility</b><p>When EdgePad asks, turn it on in the Accessibility list. Without it, corners, scrubbing and the pointer lock don’t work.</p></li>
+      <li><b>Let it control your players</b><p>The first time you scrub Spotify or Music, macOS asks whether EdgePad may control them. Click Allow.</p></li>
+    </ol>
+    <p class="note">EdgePad isn’t notarized by Apple yet, so step 2 is needed on the first launch. The EdgePad icon then appears in the menu bar, and the settings window opens on its own. From then on EdgePad updates itself.</p>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <h2 id="cta-title">Like it? Get a key</h2>
+      <p>For the first 7 days EdgePad does everything. After that it’s <span data-price>$2</span> once, no subscription<span data-sale> (discounted from $3.99 until January 1)</span>. One key works on three of your Macs.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="/en/#buy">Buy EdgePad</a>
+        <a class="btn btn-ghost" href="/en/">What EdgePad does</a>
+      </div>
+      <p class="note">Can’t get it installed? Email <a href="mailto:support@edgepad.app">support@edgepad.app</a> and we’ll help.</p>
+    </section>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="/en/"><img src="/assets/icon-256.png" alt="" width="34" height="34">EdgePad</a>
+    <nav class="foot-links" aria-label="Documents">
+      <a href="/terms.html#en">Terms</a>
+      <a href="/refund.html#en">Refunds</a>
+      <a href="/privacy.html#en">Privacy</a>
+      <a href="https://www.instagram.com/_.alewex/" rel="noopener">Instagram</a>
+      <a href="mailto:support@edgepad.app">Email</a>
+    </nav>
+    <p>© 2026 EdgePad. Mac, MacBook and macOS are trademarks of Apple Inc.</p>
+  </div>
+</footer>
+
+<script>
+  // Download counter: every Download button on the site leads here, and Cloudflare Web Analytics
+  // counts views of this page (/download/ and /en/download/). The file itself starts right away.
+  window.addEventListener('load', function () {
+    setTimeout(function () { location.href = '/EdgePad.dmg'; }, 300);
+  });
+</script>
+<script src="/assets/price.js"></script>
+<!-- Cloudflare Web Analytics: page views without cookies --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "61bad66f031142b1a71217af0bf0dab3"}'></script>
+</body>
+</html>

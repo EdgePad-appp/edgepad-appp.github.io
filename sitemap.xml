@@ -17,17 +17,31 @@
   </url>
   <url>
     <loc>https://edgepad.app/external-monitor-brightness-mac/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://edgepad.app/external-monitor-brightness-mac/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://edgepad.app/en/external-monitor-brightness-mac/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://edgepad.app/en/external-monitor-brightness-mac/"/>
   </url>
   <url>
     <loc>https://edgepad.app/en/external-monitor-brightness-mac/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://edgepad.app/external-monitor-brightness-mac/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://edgepad.app/en/external-monitor-brightness-mac/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://edgepad.app/en/external-monitor-brightness-mac/"/>
+  </url>
+  <url>
+    <loc>https://edgepad.app/keyboard-backlight-mac/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://edgepad.app/keyboard-backlight-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edgepad.app/en/keyboard-backlight-mac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://edgepad.app/en/keyboard-backlight-mac/"/>
+  </url>
+  <url>
+    <loc>https://edgepad.app/en/keyboard-backlight-mac/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://edgepad.app/keyboard-backlight-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edgepad.app/en/keyboard-backlight-mac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://edgepad.app/en/keyboard-backlight-mac/"/>
   </url>
   <url>
     <loc>https://edgepad.app/terms.html</loc>

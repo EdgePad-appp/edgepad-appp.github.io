@@ -105,3 +105,35 @@
 @media (max-width: 480px) {
   .cta-actions .btn { width: 100%; }
 }
+
+/* The download page (/download/): the home page's install steps inside a guide. */
+.guide .lead { margin: 14px 0 0; color: var(--fg); font-size: 1.12rem; }
+.guide .install-list { margin-top: 22px; padding-left: 0; }
+.guide .install-list li { margin: 0; }
+.guide .install-list p { margin: 6px 0 0; font-size: 0.95rem; }
+.guide .note { margin: 18px 0 0; color: var(--fg-faint); font-size: 0.92rem; }
+
+/* The keyboard backlight guide: a finger slides right along the top strip and the keys light up. */
+.kb-finger { animation: kb-finger 5.2s ease-in-out infinite; }
+.kb-legend { animation: kb-legend 5.2s ease-in-out infinite; }
+.kb-well { animation: kb-well 5.2s ease-in-out infinite; }
+@keyframes kb-finger {
+  0%, 12% { transform: translateX(0); }
+  46%, 58% { transform: translateX(184px); }
+  92%, 100% { transform: translateX(0); }
+}
+@keyframes kb-legend {
+  0%, 12% { opacity: 0.1; }
+  46%, 58% { opacity: 1; }
+  92%, 100% { opacity: 0.1; }
+}
+@keyframes kb-well {
+  0%, 12% { opacity: 0.05; }
+  46%, 58% { opacity: 0.42; }
+  92%, 100% { opacity: 0.05; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kb-finger { animation: none; transform: translateX(130px); }
+  .kb-legend { animation: none; opacity: 0.75; }
+  .kb-well { animation: none; opacity: 0.3; }
+}
