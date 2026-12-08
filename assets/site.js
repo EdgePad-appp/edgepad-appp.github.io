@@ -9,8 +9,8 @@
   // Кнопки «Завантажити» ведуть на /download/ (/en/download/): та сторінка запускає завантаження
   // файлу, а Cloudflare Web Analytics рахує її перегляди, тобто кількість завантажень.
   const RELEASE = {
-    version: '1.6.1',
-    sizeMB: 1.5,
+    version: '1.7',
+    sizeMB: 1.6,
     file: '/EdgePad.dmg',
   };
   // Продаж. checkout — посилання на оплату з Creem (Products → EdgePad → Share).

@@ -1,18 +1,18 @@
 {
-  "build" : 10,
+  "build" : 11,
   "minimumSystem" : "13.0",
   "notes" : {
     "en" : [
-      "Volume no longer lags behind your finger, and the indicator moves smoothly.",
-      "Four scroll sounds to choose from: click, drop, wood and glass (Feedback tab)."
+      "New look: a black background and a champagne accent, like the website.",
+      "The License tab shows how to buy in three steps."
     ],
     "uk" : [
-      "Гучність більше не відстає від пальця, а індикатор рухається плавно.",
-      "Чотири звуки прокрутки на вибір: клацання, крапля, дерево і скло (вкладка «Відгук»)."
+      "Новий вигляд: чорний фон і шампанський акцент, як на сайті.",
+      "Вкладка «Ліцензія» показує, як купити, трьома кроками."
     ]
   },
-  "signature" : "1mRnRm9a0C0qk/OWZhnZxAP6zJDt7nx7S/O3Kr9p9iz8zwp0Hh0BURLmQWXrfAA4mQBQ1aJNF5V2vvWr8tEHDA==",
-  "size" : 1112475,
-  "url" : "https://edgepad.app/updates/EdgePad-1.6.1.zip",
-  "version" : "1.6.1"
+  "signature" : "kFC3IyrmF7Sxt2CmTpPz+cBoqLDaPvywJkZK6qxorIfGb/N6CIAfkugL9RWA64tbAaOUR/GFQReIkvbXmLlVCg==",
+  "size" : 1164563,
+  "url" : "https://edgepad.app/updates/EdgePad-1.7.zip",
+  "version" : "1.7"
 }
