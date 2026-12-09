@@ -34,6 +34,10 @@
     selected: 'Selected. Press ⌘C to copy',
     fileCopied: 'File link copied',
     siteCopied: 'Site link copied',
+    sendLabel: 'Send the link to myself',
+    sendNote: 'EdgePad runs on a Mac only. Send yourself the link and open it on your computer.',
+    sendText: 'EdgePad for Mac: brightness, volume and scrubbing with one finger along the trackpad edge. Open it on your Mac.',
+    sendCopied: 'Link copied. Open it on your Mac',
     shareText: 'Brightness, volume and scrubbing with one finger along the edge of your Mac trackpad',
     tabs: {
       zones: ['EdgePad settings window, Edges tab', 'The action, width and speed of each edge, and the scrub step.'],
@@ -56,6 +60,10 @@
     selected: 'Виділено. Натисніть ⌘C, щоб скопіювати',
     fileCopied: 'Посилання на файл скопійовано',
     siteCopied: 'Посилання на сайт скопійовано',
+    sendLabel: 'Надіслати собі посилання',
+    sendNote: 'EdgePad працює лише на Mac. Надішліть собі посилання й відкрийте його на комп’ютері.',
+    sendText: 'EdgePad для Mac: яскравість, гучність і перемотка одним пальцем по краю трекпада. Відкрийте на комп’ютері.',
+    sendCopied: 'Посилання скопійовано. Відкрийте його на Mac',
     shareText: 'Яскравість, гучність і перемотка одним пальцем по краю трекпада Mac',
     tabs: {
       zones: ['Вікно налаштувань EdgePad, вкладка «Краї»', 'Дія, ширина і швидкість кожного краю та крок перемотки.'],
@@ -128,6 +136,40 @@
     }
     copy(siteURL, T.siteCopied);
   });
+
+  // Телефон, планшет чи ПК з Windows: EdgePad там не встановити. Замість «Завантажити» пропонуємо надіслати
+  // посилання собі, щоб відкрити сайт на Mac. Посилання веде на /m/ (або /en/m/): Cloudflare Web Analytics
+  // рахує його відкриття, тобто скільки людей справді повернулися з Mac. Справжній Mac має 0 дотиків екрана
+  // (iPad у режимі «сайт для комп’ютера» називає себе Macintosh, але має кілька).
+  const UA = navigator.userAgent;
+  const IS_MAC = /Macintosh/.test(UA) && !(navigator.maxTouchPoints > 1);
+  if (!IS_MAC) {
+    const sendURL = location.origin + (EN ? '/en/m/' : '/m/');
+    const sendIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>';
+    document.querySelectorAll('a[href$="/download/"]').forEach((link) => {
+      link.innerHTML = sendIcon + T.sendLabel;
+      link.addEventListener('click', async (event) => {
+        event.preventDefault();
+        if (navigator.share) {
+          try { await navigator.share({ title: 'EdgePad', text: T.sendText, url: sendURL }); return; } catch (error) { if (error && error.name === 'AbortError') return; }
+        }
+        try {
+          await navigator.clipboard.writeText(sendURL);
+          showToast(T.sendCopied);
+        } catch (_) {
+          location.href = 'mailto:?subject=' + encodeURIComponent('EdgePad') + '&body=' + encodeURIComponent(T.sendText + '\n\n' + sendURL);
+        }
+      });
+    });
+    const heroActions = document.querySelector('.hero .cta-row');
+    if (heroActions) {
+      const note = document.createElement('p');
+      note.className = 'meta';
+      note.textContent = T.sendNote;
+      heroActions.insertAdjacentElement('afterend', note);
+    }
+    $('share').style.display = 'none';
+  }
 
   // --- вкладки зі скриншотами застосунку ---
   // Англійська сторінка показує англійський інтерфейс (assets/en/, з `EdgePad --lang en --marketing`).
