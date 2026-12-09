@@ -13,11 +13,14 @@
     sizeMB: 1.6,
     file: '/EdgePad.dmg',
   };
-  // Продаж. checkout — посилання на оплату з Creem (Products → EdgePad → Share).
-  // Поки воно порожнє, кнопка «Купити» лише каже, що продаж скоро відкриється.
+  // Продаж. Кнопка «Купити» веде на /buy/ (або /en/buy/): Cloudflare Web Analytics рахує перегляди цієї
+  // сторінки, тобто кліки на «Купити», а за мить вона перекидає на оплату в Creem. Саме посилання Creem
+  // (Products → EdgePad → Share) лежить у buy/index.html і en/buy/index.html (атрибут data-to),
+  // а також у JSON-LD обох головних сторінок і в llms.txt: змінюючи товар, поправте всі ці місця.
+  // Поки checkout порожній, кнопка «Купити» лише каже, що продаж скоро відкриється.
   // Ціна і знижка — в assets/price.js.
   const STORE = {
-    checkout: 'https://www.creem.io/product/prod_5KFUcEc7kQLLhs3rM1wYvk',
+    checkout: document.documentElement.lang === 'en' ? '/en/buy/' : '/buy/',
   };
   // ------------------------------------------------------------------
 
