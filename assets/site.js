@@ -180,14 +180,58 @@
     feedback: { src: SHOTS + 'app-feedback.jpg', alt: T.tabs.feedback[0], text: T.tabs.feedback[1] },
   };
   Object.values(TABS).forEach((tab) => { const img = new Image(); img.src = tab.src; });
-  document.querySelectorAll('.tabs button').forEach((button) => {
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const tabsBar = document.querySelector('.tabs');
+  const tabButtons = [...tabsBar.querySelectorAll('button')];
+  const shot = $('appShot');
+  const tabText = $('tabText');
+  // Виділення вкладки — окрема «пігулка», що переїжджає під вибрану кнопку, як у налаштуваннях macOS.
+  const pill = document.createElement('span');
+  pill.className = 'tabs-pill';
+  pill.setAttribute('aria-hidden', 'true');
+  tabsBar.prepend(pill);
+  tabsBar.classList.add('has-pill');
+  function placePill() {
+    const on = tabButtons.find((b) => b.getAttribute('aria-selected') === 'true') || tabButtons[0];
+    pill.style.width = on.offsetWidth + 'px';
+    pill.style.height = on.offsetHeight + 'px';
+    pill.style.transform = `translate(${on.offsetLeft}px, ${on.offsetTop}px)`;
+  }
+  placePill();
+  requestAnimationFrame(() => requestAnimationFrame(() => pill.classList.add('ready')));
+  window.addEventListener('resize', placePill);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(placePill);
+  tabButtons.forEach((button) => {
     button.addEventListener('click', () => {
       const tab = TABS[button.dataset.tab];
-      document.querySelectorAll('.tabs button').forEach((b) => b.setAttribute('aria-selected', String(b === button)));
+      tabButtons.forEach((b) => b.setAttribute('aria-selected', String(b === button)));
+      placePill();
       $('app-shot').setAttribute('aria-labelledby', button.id);
-      $('appShot').src = tab.src;
-      $('appShot').alt = tab.alt;
-      $('tabText').textContent = tab.text;
+      if (!calm && shot.getAttribute('src') !== tab.src) {
+        // Старий скриншот лежить зверху й тане, коли під ним уже готовий новий.
+        const before = shot.cloneNode(false);
+        before.removeAttribute('id');
+        before.alt = '';
+        before.setAttribute('aria-hidden', 'true');
+        before.className = 'shot-old';
+        shot.after(before);
+        void before.offsetWidth;
+        const fade = () => {
+          before.classList.add('out');
+          setTimeout(() => before.remove(), 450);
+        };
+        shot.src = tab.src;
+        (shot.decode ? shot.decode() : Promise.resolve()).then(fade, fade);
+      } else {
+        shot.src = tab.src;
+      }
+      shot.alt = tab.alt;
+      if (calm) {
+        tabText.textContent = tab.text;
+      } else {
+        tabText.classList.add('swap');
+        setTimeout(() => { tabText.textContent = tab.text; tabText.classList.remove('swap'); }, 160);
+      }
     });
   });
 
@@ -654,5 +698,6 @@
   render();
   showCompact('vol', ICON.vol, T.volume, S.vol);
   hideHudSoon();
-  scheduleGhost(1400);
+  // Автодемо починається, коли краї трекпада вже «обведені» на вступі (site.css, розділ «motion»).
+  scheduleGhost(2300);
 })();
